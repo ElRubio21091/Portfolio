@@ -27,8 +27,19 @@ _Última actualización: 2026-12-07_
 10. El usuario pidió no añadir nunca a Claude como coautor (guardado en memoria). Se confirmó el repo: `ElRubio21091/Portfolio`.
 11. Con permiso del usuario: commit local "Traducción en/es/ca, proyecto RRM y docs de estado" (sin `Co-Authored-By`). **No se ha hecho push.**
 
+12. El usuario aprobó el push, pero `git push origin main` **falló**: Git pide usuario/contraseña de GitHub y la sesión de Claude no puede introducirlos. El usuario debe hacer el push desde su terminal.
+
+13. El usuario hizo el push él mismo.
+14. Tarea de clase **7HHEP** (hábitos 1-3 de Covey): añadir (1) ejemplo de proactividad, (2) declaración de misión, (3) prioridades rocas/piedras/arena; entregar PDF de la misión + enlace al portfolio. El usuario pidió la sección con lorem ipsum y una guía de qué poner; él escribirá los textos. Hecho: `Habitos.astro`, textos `habits` en `ui.ts` (3 idiomas, lorem), enlace "7 hábitos" en el menú. Probado en el navegador: OK, sin errores. Sin commit.
+
+15. Nueva tarea: hábitos 4 (ganar-ganar), 5 (frases empáticas), 6 (sinergia) y equilibrio personal en 4 dimensiones (hábito 7, "afila la sierra"). Añadidos a `Habitos.astro` con lorem ipsum en 3 idiomas. El servidor servía CSS viejo: se reinició (`astro dev stop` + `--background`, ahora pid 6088). Probado en el navegador: OK. Sin commit.
+
+16. El usuario pidió commits separados por tarea (él hace el push): `88fd311` hábitos 1-3, `5ea52d2` hábitos 4-7, y un commit final con estos docs. Se explicó cómo encender y probar el portfolio (ver `estado-portfolio.md` → "Cómo encender y probar").
+
 ## Próximos pasos
+- El usuario hace el push de los 3 commits.
+- El usuario escribe sus textos de los 7 hábitos y aporta `public/mision.pdf`.
 - Que el usuario revise las traducciones al inglés y catalán.
-- Decidir si hacer `git push` (siempre preguntando antes).
+- Publicar el portfolio en internet (las tareas piden el enlace).
 - Resto de pendientes de `estado-portfolio.md` (CV en PDF, limpieza de `public/`, contacto, portada real).
 - Después: resto de pendientes de `estado-portfolio.md` (CV en PDF, limpieza de `public/`, contacto, portada real).
