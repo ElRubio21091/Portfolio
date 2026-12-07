@@ -1,19 +1,25 @@
 ---
+import { getLang, useTranslations } from '../i18n/ui';
+
+const t = useTranslations(getLang(Astro.currentLocale));
+
 // Añade aquí tus certificados. Imágenes en public/certificados/
-const certificados = [
-  { titulo: 'V7 · Creación de videojuegos con Unity (avanzado, proyectos)', entidad: 'ClauTIC', anio: '2025', archivo: 'v7-unity-avanzado.jpg' },
-  { titulo: 'V6 · Creación de videojuegos con Unity (intermedio)', entidad: 'ClauTIC', anio: '2024', archivo: 'v6-unity-intermedio.jpg' },
-  { titulo: 'V5 · Creación de videojuegos con Unity (inicial)', entidad: 'ClauTIC', anio: '2023', archivo: 'v5-unity-inicial.jpg' },
-  { titulo: 'V4 · Creación de videojuegos con Unreal, Stencyl y Roblox', entidad: 'ClauTIC', anio: '2022', archivo: 'v4-unreal-roblox.jpg' },
-  { titulo: 'V3 · Creación de videojuegos con Scratch (avanzado)', entidad: 'ClauTIC', anio: '2021', archivo: 'v3-scratch-avanzado.jpg' },
-  { titulo: 'GBL · Minecraft Exploration, Galaxy, arquitectura y Redstone Lab', entidad: 'ClauTIC', anio: '2019', archivo: 'gbl-minecraft.jpg' },
-  { titulo: 'XIII Certamen Nacional de Lectura en Voz Alta', entidad: 'Fundació Enciclopèdia Catalana', anio: '2017', archivo: 'lectura-en-voz-alta.jpg' },
+// Los títulos traducidos están en src/i18n/ui.ts (certificates.titles), en este mismo orden.
+const datos = [
+  { entidad: 'ClauTIC', anio: '2025', archivo: 'v7-unity-avanzado.jpg' },
+  { entidad: 'ClauTIC', anio: '2024', archivo: 'v6-unity-intermedio.jpg' },
+  { entidad: 'ClauTIC', anio: '2023', archivo: 'v5-unity-inicial.jpg' },
+  { entidad: 'ClauTIC', anio: '2022', archivo: 'v4-unreal-roblox.jpg' },
+  { entidad: 'ClauTIC', anio: '2021', archivo: 'v3-scratch-avanzado.jpg' },
+  { entidad: 'ClauTIC', anio: '2019', archivo: 'gbl-minecraft.jpg' },
+  { entidad: 'Fundació Enciclopèdia Catalana', anio: '2017', archivo: 'lectura-en-voz-alta.jpg' },
 ];
+const certificados = datos.map((c, i) => ({ ...c, titulo: t.certificates.titles[i] ?? c.archivo }));
 ---
 
 <section id="certificados" class="section">
-  <h2>Certificados</h2>
-  <p class="intro">Formación y cursos que he completado. Pulsa en uno para verlo en grande.</p>
+  <h2>{t.certificates.title}</h2>
+  <p class="intro">{t.certificates.intro}</p>
   <ul class="grid">
     {
       certificados.map((c) => (
@@ -21,7 +27,7 @@ const certificados = [
           <a href={`/certificados/${c.archivo}`} target="_blank" rel="noopener">
             <img
               src={`/certificados/${c.archivo}`}
-              alt={`Certificado: ${c.titulo}`}
+              alt={`${t.certificates.altPrefix}: ${c.titulo}`}
               loading="lazy"
               decoding="async"
             />

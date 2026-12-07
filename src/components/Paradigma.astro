@@ -1,25 +1,15 @@
 ---
-// De la cima (arriba) a la base (abajo). Edita los textos a tu gusto.
-const niveles = [
-  { etiqueta: 'cima', puntos: ['Sé siempre puntual.'] },
-  {
-    etiqueta: 'crecimiento',
-    puntos: ['Desarrolla y fortalece tus pasiones.', 'Una buena actitud es la clave del éxito.'],
-  },
-  {
-    etiqueta: 'cimientos',
-    puntos: [
-      'Haz ejercicio, come bien y cuida a quienes consideras familia.',
-      'Trabajando en equipo, los sueños se cumplen.',
-      'Vive y deja vivir.',
-    ],
-  },
-];
+import { getLang, useTranslations } from '../i18n/ui';
+
+const t = useTranslations(getLang(Astro.currentLocale));
+
+// De la cima (arriba) a la base (abajo). Los textos están en src/i18n/ui.ts.
+const niveles = t.paradigm.levels;
 ---
 
 <section id="paradigma" class="section">
-  <h2>Paradigma personal</h2>
-  <p class="intro">Mis principios, ordenados en tres niveles: lo de abajo sostiene lo de arriba.</p>
+  <h2>{t.paradigm.title}</h2>
+  <p class="intro">{t.paradigm.intro}</p>
 
   <ol class="pyramid">
     {

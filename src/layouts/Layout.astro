@@ -1,16 +1,24 @@
 ---
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import { languages, getLang, useTranslations, type Lang } from '../i18n/ui';
+
+const lang = getLang(Astro.currentLocale);
+const t = useTranslations(lang);
+
 interface Props {
   title?: string;
 }
-const { title = 'Raúl | Portfolio' } = Astro.props;
+const { title = t.meta.title } = Astro.props;
+const langCodes = Object.keys(languages) as Lang[];
 ---
 
 <!doctype html>
-<html lang="es">
+<html lang={lang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
-    <meta name="description" content="Portfolio de Raúl, desarrollador web." />
+    <meta name="description" content={t.meta.description} />
+    {langCodes.map((l) => <link rel="alternate" hreflang={l} href={getRelativeLocaleUrl(l)} />)}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -56,6 +64,12 @@ const { title = 'Raúl | Portfolio' } = Astro.props;
       .nav nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.25rem 1.25rem; }
       .nav a { text-decoration: none; color: var(--muted); }
       .nav a:hover, .nav .logo { color: var(--accent); }
+      .lang-switch {
+        display: flex; gap: 0.15rem;
+        padding-left: 1rem; border-left: 1px solid var(--line);
+      }
+      .lang-switch a { padding: 0 0.3rem; border-radius: 4px; }
+      .lang-switch a[aria-current='page'] { color: #0d1117; background: var(--accent); }
       footer {
         padding: 2rem; text-align: center; color: var(--muted);
         font-family: var(--mono); font-size: 0.85rem;
@@ -67,12 +81,26 @@ const { title = 'Raúl | Portfolio' } = Astro.props;
     <header class="nav">
       <a class="logo" href="#inicio">~/raul</a>
       <nav>
-        <a href="#sobre-mi">sobre mí</a>
-        <a href="#cv">currículum</a>
-        <a href="#habilidades">habilidades</a>
-        <a href="#paradigma">paradigma</a>
-        <a href="#proyecto">proyecto</a>
-        <a href="#certificados">certificados</a>
+        <a href="#sobre-mi">{t.nav.about}</a>
+        <a href="#cv">{t.nav.cv}</a>
+        <a href="#habilidades">{t.nav.skills}</a>
+        <a href="#paradigma">{t.nav.paradigm}</a>
+        <a href="#proyecto">{t.nav.project}</a>
+        <a href="#certificados">{t.nav.certificates}</a>
+        <span class="lang-switch" role="group" aria-label={t.nav.language}>
+          {
+            langCodes.map((l) => (
+              <a
+                href={getRelativeLocaleUrl(l)}
+                hreflang={l}
+                lang={l}
+                aria-current={l === lang ? 'page' : undefined}
+              >
+                {languages[l]}
+              </a>
+            ))
+          }
+        </span>
       </nav>
     </header>
     <slot />

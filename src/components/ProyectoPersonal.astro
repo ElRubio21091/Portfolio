@@ -1,26 +1,39 @@
 ---
-// Cambia estos datos por los de tu proyecto.
+import { getLang, useTranslations } from '../i18n/ui';
+
+const t = useTranslations(getLang(Astro.currentLocale));
+
+// La descripción traducida está en src/i18n/ui.ts (project.description).
 const proyecto = {
-  titulo: 'Título de mi proyecto',
-  descripcion:
-    'Explica en 2 o 3 frases de qué trata tu proyecto, qué problema resuelve o qué querías investigar, y qué hiciste tú.',
-  tecnologias: ['Unity', 'C#'],
-  imagen: '/proyecto.jpg', // opcional: pon la imagen en public/proyecto.jpg
-  enlace: 'https://TU-USUARIO.itch.io/TU-JUEGO', // pega aquí el enlace de tu página de itch.io
+  titulo: 'Gestor Multimedia RRM',
+  descripcion: t.project.description,
+  tecnologias: ['Flutter', 'Dart', 'Kotlin', 'SQLite'],
+  imagen: '', // cuando tengas portada: pon la imagen en public/ y escribe aquí su ruta, p. ej. '/proyecto.jpg'
+  portada: 'RRM', // texto de la caja que se muestra si no hay imagen
+  enlace: 'https://github.com/ElRubio21091/GestorMultimediaRRM',
 };
 ---
 
 <section id="proyecto" class="section">
-  <h2>Proyecto personal</h2>
+  <h2>{t.project.title}</h2>
   <article class="card">
-    <img src={proyecto.imagen} alt={`Imagen de ${proyecto.titulo}`} loading="lazy" />
+    {
+      proyecto.imagen ? (
+        <img src={proyecto.imagen} alt={`${t.project.imageAlt} ${proyecto.titulo}`} loading="lazy" />
+      ) : (
+        <div class="cover" aria-hidden="true">
+          <span class="cover-tag">&lt;/&gt;</span>
+          <span class="cover-text">{proyecto.portada}</span>
+        </div>
+      )
+    }
     <div class="body">
       <h3>{proyecto.titulo}</h3>
       <p>{proyecto.descripcion}</p>
       <ul class="tags">
         {proyecto.tecnologias.map((t) => <li>{t}</li>)}
       </ul>
-      <a class="btn" href={proyecto.enlace} target="_blank" rel="noopener">Ver en itch.io</a>
+      <a class="btn" href={proyecto.enlace} target="_blank" rel="noopener">{t.project.button}</a>
     </div>
   </article>
 </section>
@@ -34,6 +47,16 @@ const proyecto = {
     overflow: hidden;
   }
   img { width: 100%; height: 100%; min-height: 14rem; object-fit: cover; background: var(--bg); }
+  .cover {
+    min-height: 14rem; display: grid; place-content: center; justify-items: center; gap: 0.25rem;
+    background:
+      radial-gradient(circle at 30% 20%, rgba(121, 192, 255, 0.18), transparent 60%),
+      var(--bg);
+    border-right: 1px solid var(--line);
+    font-family: var(--mono);
+  }
+  .cover-tag { color: var(--warm); font-size: 1rem; }
+  .cover-text { color: var(--accent); font-size: clamp(3rem, 8vw, 4.5rem); font-weight: 700; letter-spacing: 0.1em; }
   .body { padding: 1.5rem; }
   h3 { font-size: 1.3rem; }
   .body p { color: var(--muted); margin: 0 0 1rem; }
@@ -48,5 +71,8 @@ const proyecto = {
     font-family: var(--mono); font-weight: 700; font-size: 0.9rem; text-decoration: none;
   }
   .btn:hover { filter: brightness(1.1); }
-  @media (max-width: 640px) { .card { grid-template-columns: 1fr; } }
+  @media (max-width: 640px) {
+    .card { grid-template-columns: 1fr; }
+    .cover { border-right: 0; border-bottom: 1px solid var(--line); }
+  }
 </style>
