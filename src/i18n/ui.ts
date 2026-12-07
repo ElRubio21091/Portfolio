@@ -12,6 +12,14 @@ export const languages = {
 export type Lang = keyof typeof languages;
 export const defaultLang: Lang = 'en';
 
+// Texto de relleno para la sección 7 Hábitos (se sustituirá por el texto real).
+const LOREM =
+  'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.';
+const LOREM_SHORT = [
+  'Lorem ipsum dolor sit amet',
+  'Consectetur adipiscing elit',
+  'Sed do eiusmod tempor',
+];
 const en = {
   meta: {
     title: 'Raúl | Portfolio',
@@ -22,6 +30,7 @@ const en = {
     cv: 'résumé',
     skills: 'skills',
     paradigm: 'paradigm',
+    habits: '7 habits',
     project: 'project',
     certificates: 'certificates',
     language: 'Language',
@@ -86,6 +95,32 @@ const en = {
       },
     ],
   },
+  habits: {
+    title: '7 Habits',
+    intro: 'The first three habits from “The 7 Habits of Highly Effective People” (Stephen R. Covey), applied to my life.',
+    habitLabel: 'habit',
+    proactive: {
+      title: 'Be proactive',
+      subtitle: 'An example of proactivity in my life',
+      paragraphs: [LOREM, LOREM],
+    },
+    mission: {
+      title: 'Begin with the end in mind',
+      subtitle: 'My mission statement',
+      text: LOREM,
+      pdf: 'View mission statement (PDF)',
+    },
+    priorities: {
+      title: 'First things first',
+      subtitle: 'My priorities: rocks, pebbles and sand',
+      intro: LOREM,
+      levels: [
+        { name: 'Rocks', hint: 'What matters most', items: LOREM_SHORT },
+        { name: 'Pebbles', hint: 'Important, but they can wait', items: LOREM_SHORT },
+        { name: 'Sand', hint: 'Small things that fill the gaps', items: LOREM_SHORT },
+      ],
+    },
+  },
   project: {
     title: 'Personal project',
     description:
@@ -121,6 +156,7 @@ const es: Dictionary = {
     cv: 'currículum',
     skills: 'habilidades',
     paradigm: 'paradigma',
+    habits: '7 hábitos',
     project: 'proyecto',
     certificates: 'certificados',
     language: 'Idioma',
@@ -185,6 +221,32 @@ const es: Dictionary = {
       },
     ],
   },
+  habits: {
+    title: '7 Hábitos',
+    intro: 'Los tres primeros hábitos de «Los 7 hábitos de la gente altamente efectiva» (Stephen R. Covey), aplicados a mi vida.',
+    habitLabel: 'hábito',
+    proactive: {
+      title: 'Sé proactivo',
+      subtitle: 'Un ejemplo de proactividad en mi vida',
+      paragraphs: [LOREM, LOREM],
+    },
+    mission: {
+      title: 'Empieza con un fin en mente',
+      subtitle: 'Mi declaración de misión',
+      text: LOREM,
+      pdf: 'Ver declaración de misión (PDF)',
+    },
+    priorities: {
+      title: 'Primero lo primero',
+      subtitle: 'Mis prioridades: rocas, piedras y arena',
+      intro: LOREM,
+      levels: [
+        { name: 'Rocas', hint: 'Lo más importante', items: LOREM_SHORT },
+        { name: 'Piedras', hint: 'Importante, pero puede esperar', items: LOREM_SHORT },
+        { name: 'Arena', hint: 'Lo pequeño que rellena los huecos', items: LOREM_SHORT },
+      ],
+    },
+  },
   project: {
     title: 'Proyecto personal',
     description:
@@ -218,6 +280,7 @@ const ca: Dictionary = {
     cv: 'currículum',
     skills: 'habilitats',
     paradigm: 'paradigma',
+    habits: '7 hàbits',
     project: 'projecte',
     certificates: 'certificats',
     language: 'Idioma',
@@ -281,6 +344,32 @@ const ca: Dictionary = {
         ],
       },
     ],
+  },
+  habits: {
+    title: '7 Hàbits',
+    intro: 'Els tres primers hàbits de «Els 7 hàbits de la gent altament efectiva» (Stephen R. Covey), aplicats a la meva vida.',
+    habitLabel: 'hàbit',
+    proactive: {
+      title: 'Sigues proactiu',
+      subtitle: 'Un exemple de proactivitat a la meva vida',
+      paragraphs: [LOREM, LOREM],
+    },
+    mission: {
+      title: 'Comença amb una fi en ment',
+      subtitle: 'La meva declaració de missió',
+      text: LOREM,
+      pdf: 'Veure declaració de missió (PDF)',
+    },
+    priorities: {
+      title: 'Primer el primer',
+      subtitle: 'Les meves prioritats: roques, pedres i sorra',
+      intro: LOREM,
+      levels: [
+        { name: 'Roques', hint: 'El més important', items: LOREM_SHORT },
+        { name: 'Pedres', hint: 'Important, però pot esperar', items: LOREM_SHORT },
+        { name: 'Sorra', hint: 'Les coses petites que omplen els buits', items: LOREM_SHORT },
+      ],
+    },
   },
   project: {
     title: 'Projecte personal',

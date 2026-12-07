@@ -1,0 +1,189 @@
+---
+// Sección "7 Hábitos" (hábitos 1, 2 y 3 de Stephen R. Covey).
+// Los textos están en src/i18n/ui.ts → habits. El PDF de la misión va en public/mision.pdf.
+import { getLang, useTranslations } from '../i18n/ui';
+
+const t = useTranslations(getLang(Astro.currentLocale));
+const h = t.habits;
+const pdfMision = '/mision.pdf';
+const texturas = ['rocks', 'pebbles', 'sand'];
+---
+
+<section id="habitos" class="section">
+  <h2>{h.title}</h2>
+  <p class="intro">{h.intro}</p>
+
+  <!-- Hábito 1: proactividad -->
+  <article class="habit">
+    <header class="habit-head">
+      <span class="num">01</span>
+      <div>
+        <p class="label">// {h.habitLabel} 1</p>
+        <h3>{h.proactive.title}</h3>
+        <p class="subtitle">{h.proactive.subtitle}</p>
+      </div>
+    </header>
+    <div class="habit-body story">
+      {h.proactive.paragraphs.map((p) => <p>{p}</p>)}
+    </div>
+  </article>
+
+  <!-- Hábito 2: declaración de misión -->
+  <article class="habit">
+    <header class="habit-head">
+      <span class="num">02</span>
+      <div>
+        <p class="label">// {h.habitLabel} 2</p>
+        <h3>{h.mission.title}</h3>
+        <p class="subtitle">{h.mission.subtitle}</p>
+      </div>
+    </header>
+    <div class="habit-body">
+      <figure class="editor">
+        <div class="editor-bar" aria-hidden="true">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="file">mission.md</span>
+        </div>
+        <blockquote>{h.mission.text}</blockquote>
+      </figure>
+      <a class="btn" href={pdfMision} target="_blank" rel="noopener">{h.mission.pdf}</a>
+    </div>
+  </article>
+
+  <!-- Hábito 3: rocas, piedras y arena -->
+  <article class="habit">
+    <header class="habit-head">
+      <span class="num">03</span>
+      <div>
+        <p class="label">// {h.habitLabel} 3</p>
+        <h3>{h.priorities.title}</h3>
+        <p class="subtitle">{h.priorities.subtitle}</p>
+      </div>
+    </header>
+    <div class="habit-body">
+      <p class="priorities-intro">{h.priorities.intro}</p>
+      <ol class="jar">
+        {
+          h.priorities.levels.map((nivel, i) => (
+            <li class={`level ${texturas[i]}`}>
+              <div class="texture" aria-hidden="true" />
+              <div class="level-body">
+                <h4>
+                  <span class="rank">{i + 1}</span> {nivel.name}
+                </h4>
+                <p class="hint">{nivel.hint}</p>
+                <ul>
+                  {nivel.items.map((item) => <li>{item}</li>)}
+                </ul>
+              </div>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </article>
+
+</section>
+
+<style>
+  .section { max-width: 62rem; margin: 0 auto; padding: 4.5rem clamp(1rem, 5vw, 3rem); }
+  .section h2 { font-size: 1.8rem; color: var(--accent); }
+  .intro { color: var(--muted); margin: 0 0 2rem; max-width: 46rem; }
+
+  /* Cada hábito: número grande + título a la izquierda, contenido a la derecha */
+  .habit {
+    display: grid; grid-template-columns: minmax(0, 18rem) minmax(0, 1fr); gap: 1.5rem 2.5rem;
+    padding: 2rem 0; border-top: 1px solid var(--line);
+  }
+  .habit-head { display: flex; gap: 1rem; align-items: flex-start; }
+  .num {
+    font-family: var(--mono); font-weight: 700; font-size: 3rem; line-height: 1;
+    color: transparent; -webkit-text-stroke: 1px var(--accent);
+  }
+  .label { font-family: var(--mono); font-size: 0.75rem; color: var(--warm); margin: 0 0 0.3rem; }
+  h3 { font-size: 1.25rem; margin: 0 0 0.4rem; }
+  .subtitle { color: var(--muted); font-size: 0.9rem; margin: 0; }
+  .habit-body p { margin: 0 0 1rem; }
+
+  /* Hábito 1 */
+  .story {
+    background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--accent);
+    border-radius: 8px; padding: 1.25rem 1.5rem;
+  }
+  .story p:last-child { margin-bottom: 0; }
+
+  /* Hábito 2: misión como archivo abierto en un editor */
+  .editor {
+    margin: 0 0 1.25rem; background: var(--panel);
+    border: 1px solid var(--line); border-radius: 8px; overflow: hidden;
+  }
+  .editor-bar {
+    display: flex; align-items: center; gap: 0.4rem;
+    padding: 0.55rem 0.9rem; background: #11161d; border-bottom: 1px solid var(--line);
+  }
+  .dot { width: 0.65rem; height: 0.65rem; border-radius: 50%; background: var(--line); }
+  .dot:nth-child(1) { background: #ff7b72; }
+  .dot:nth-child(2) { background: var(--warm); }
+  .dot:nth-child(3) { background: #7ee787; }
+  .file { margin-left: 0.6rem; font-family: var(--mono); font-size: 0.8rem; color: var(--muted); }
+  blockquote {
+    margin: 0; padding: 1.5rem 1.75rem;
+    font-size: 1.15rem; line-height: 1.6; font-style: italic; color: var(--text);
+    position: relative;
+  }
+  blockquote::before {
+    content: '“'; position: absolute; left: 0.5rem; top: 0.2rem;
+    font-size: 2.5rem; color: var(--accent); font-style: normal; line-height: 1;
+  }
+  .btn {
+    display: inline-block; padding: 0.7rem 1.2rem; border-radius: 6px;
+    background: var(--accent); color: #0d1117; border: 1px solid var(--accent);
+    font-family: var(--mono); font-weight: 700; font-size: 0.9rem; text-decoration: none;
+  }
+  .btn:hover { filter: brightness(1.1); }
+
+  /* Hábito 3: rocas, piedras y arena */
+  .priorities-intro { color: var(--muted); }
+  .jar {
+    list-style: none; padding: 0; margin: 0;
+    display: grid; gap: 1rem; grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .level {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: hidden;
+    display: flex; flex-direction: column;
+  }
+  .texture { height: 4.5rem; border-bottom: 1px solid var(--line); background-color: var(--bg); }
+  .rocks .texture {
+    background-image:
+      radial-gradient(circle 22px at 22% 62%, #79c0ff 21px, transparent 22px),
+      radial-gradient(circle 28px at 55% 48%, #4f8cc9 27px, transparent 28px),
+      radial-gradient(circle 18px at 84% 66%, #a5d6ff 17px, transparent 18px);
+  }
+  .pebbles .texture {
+    background-image:
+      radial-gradient(circle 7px at 50% 50%, var(--warm) 6px, transparent 7px),
+      radial-gradient(circle 5px at 50% 50%, #c98a4b 4px, transparent 5px);
+    background-size: 26px 22px, 18px 16px;
+    background-position: 0 0, 9px 8px;
+  }
+  .sand .texture {
+    background-image: radial-gradient(circle 1.6px at 50% 50%, #d9c08f 1.2px, transparent 1.6px);
+    background-size: 6px 6px;
+  }
+  .level-body { padding: 1rem 1.1rem 1.2rem; }
+  h4 { font-family: var(--mono); font-size: 1.05rem; margin: 0 0 0.2rem; }
+  .rank {
+    display: inline-grid; place-items: center; width: 1.4rem; height: 1.4rem; margin-right: 0.25rem;
+    border-radius: 50%; font-size: 0.75rem; color: #0d1117; background: var(--accent);
+  }
+  .pebbles .rank { background: var(--warm); }
+  .sand .rank { background: #d9c08f; }
+  .hint { color: var(--muted); font-size: 0.85rem; margin: 0 0 0.75rem; }
+  .level ul { margin: 0; padding-left: 1.1rem; font-size: 0.9rem; }
+  .level ul li { margin-bottom: 0.3rem; }
+
+  @media (max-width: 800px) {
+    .habit { grid-template-columns: 1fr; }
+    .jar { grid-template-columns: 1fr; }
+  }
+</style>

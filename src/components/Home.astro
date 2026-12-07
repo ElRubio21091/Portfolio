@@ -6,6 +6,7 @@ import Certificados from './Certificados.astro';
 import ProyectoPersonal from './ProyectoPersonal.astro';
 import Habilidades from './Habilidades.astro';
 import Paradigma from './Paradigma.astro';
+import Habitos from './Habitos.astro';
 import { getLang, useTranslations } from '../i18n/ui';
 
 const t = useTranslations(getLang(Astro.currentLocale));
@@ -75,6 +76,7 @@ const codeBackground = Array(6).fill(snippet).join('\n');
 
     <Habilidades />
     <Paradigma />
+    <Habitos />
     <ProyectoPersonal />
     <Certificados />
   </main>
