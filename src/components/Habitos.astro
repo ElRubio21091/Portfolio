@@ -1,5 +1,5 @@
 ---
-// Sección "7 Hábitos" (hábitos 1, 2 y 3 de Stephen R. Covey).
+// Sección "7 Hábitos" (los 7 hábitos de Stephen R. Covey).
 // Los textos están en src/i18n/ui.ts → habits. El PDF de la misión va en public/mision.pdf.
 import { getLang, useTranslations } from '../i18n/ui';
 
@@ -7,6 +7,8 @@ const t = useTranslations(getLang(Astro.currentLocale));
 const h = t.habits;
 const pdfMision = '/mision.pdf';
 const texturas = ['rocks', 'pebbles', 'sand'];
+// Iconos de las 4 dimensiones: física, social/emocional, mental, espiritual.
+const iconos = ['♥', '☺', '{ }', '✦'];
 ---
 
 <section id="habitos" class="section">
@@ -83,6 +85,98 @@ const texturas = ['rocks', 'pebbles', 'sand'];
     </div>
   </article>
 
+  <!-- Hábito 4: ganar-ganar -->
+  <article class="habit">
+    <header class="habit-head">
+      <span class="num">04</span>
+      <div>
+        <p class="label">// {h.habitLabel} 4</p>
+        <h3>{h.winWin.title}</h3>
+        <p class="subtitle">{h.winWin.subtitle}</p>
+      </div>
+    </header>
+    <div class="habit-body">
+      <div class="win-badges" aria-hidden="true">
+        <span class="win">✔ {h.winWin.me}</span>
+        <span class="plus">+</span>
+        <span class="win">✔ {h.winWin.other}</span>
+      </div>
+      <div class="story">
+        {h.winWin.paragraphs.map((p) => <p>{p}</p>)}
+      </div>
+    </div>
+  </article>
+
+  <!-- Hábito 5: frases empáticas -->
+  <article class="habit">
+    <header class="habit-head">
+      <span class="num">05</span>
+      <div>
+        <p class="label">// {h.habitLabel} 5</p>
+        <h3>{h.empathy.title}</h3>
+        <p class="subtitle">{h.empathy.subtitle}</p>
+      </div>
+    </header>
+    <div class="habit-body">
+      <ul class="chat">
+        {
+          h.empathy.phrases.map((f) => (
+            <li class={`bubble ${f.kind === 'said' ? 'said' : 'received'}`}>
+              <span class="who">{f.kind === 'said' ? h.empathy.said : h.empathy.received}</span>
+              <q>{f.text}</q>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </article>
+
+  <!-- Hábito 6: sinergia -->
+  <article class="habit">
+    <header class="habit-head">
+      <span class="num">06</span>
+      <div>
+        <p class="label">// {h.habitLabel} 6</p>
+        <h3>{h.synergy.title}</h3>
+        <p class="subtitle">{h.synergy.subtitle}</p>
+      </div>
+    </header>
+    <div class="habit-body">
+      <p class="formula" aria-hidden="true">1 + 1 = <span>3</span></p>
+      <div class="story">
+        {h.synergy.paragraphs.map((p) => <p>{p}</p>)}
+      </div>
+    </div>
+  </article>
+
+  <!-- Hábito 7: equilibrio personal (4 dimensiones) -->
+  <article class="habit">
+    <header class="habit-head">
+      <span class="num">07</span>
+      <div>
+        <p class="label">// {h.habitLabel} 7</p>
+        <h3>{h.balance.title}</h3>
+        <p class="subtitle">{h.balance.subtitle}</p>
+      </div>
+    </header>
+    <div class="habit-body">
+      <p class="priorities-intro">{h.balance.intro}</p>
+      <ul class="dimensions">
+        {
+          h.balance.dimensions.map((d, i) => (
+            <li class={`dimension d${i + 1}`}>
+              <span class="icon" aria-hidden="true">{iconos[i]}</span>
+              <h4>{d.name}</h4>
+              <p class="hint">{d.hint}</p>
+              <ul>
+                {d.items.map((item) => <li>{item}</li>)}
+              </ul>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </article>
 </section>
 
 <style>
@@ -182,8 +276,69 @@ const texturas = ['rocks', 'pebbles', 'sand'];
   .level ul { margin: 0; padding-left: 1.1rem; font-size: 0.9rem; }
   .level ul li { margin-bottom: 0.3rem; }
 
+  /* Hábito 4: ganar-ganar */
+  .win-badges { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 1rem; }
+  .win {
+    font-family: var(--mono); font-size: 0.85rem; font-weight: 700;
+    padding: 0.3rem 0.75rem; border-radius: 999px;
+    color: #7ee787; border: 1px solid #7ee787; background: rgba(126, 231, 135, 0.08);
+  }
+  .plus { font-family: var(--mono); color: var(--muted); }
+
+  /* Hábito 5: frases como un chat */
+  .chat { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.9rem; }
+  .bubble {
+    max-width: 85%; padding: 0.8rem 1rem; border-radius: 12px;
+    border: 1px solid var(--line); background: var(--panel);
+  }
+  .bubble.received { justify-self: start; border-bottom-left-radius: 2px; }
+  .bubble.said {
+    justify-self: end; border-bottom-right-radius: 2px;
+    background: #1f3a52; border-color: #2d5a80;
+  }
+  .who {
+    display: block; font-family: var(--mono); font-size: 0.7rem; margin-bottom: 0.3rem;
+    color: var(--warm);
+  }
+  .said .who { color: var(--accent); text-align: right; }
+  q { font-style: italic; }
+
+  /* Hábito 6: sinergia */
+  .formula {
+    font-family: var(--mono); font-weight: 700; font-size: 1.6rem; color: var(--muted);
+    margin: 0 0 1rem !important;
+  }
+  .formula span { color: var(--warm); font-size: 2.2rem; }
+
+  /* Hábito 7: las 4 dimensiones */
+  .dimensions {
+    list-style: none; padding: 0; margin: 0;
+    display: grid; gap: 1rem; grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .dimension {
+    --c: var(--accent);
+    background: var(--panel); border: 1px solid var(--line); border-top: 3px solid var(--c);
+    border-radius: 8px; padding: 1rem 1.1rem 1.2rem;
+  }
+  .d1 { --c: #ff7b72; }
+  .d2 { --c: var(--warm); }
+  .d3 { --c: var(--accent); }
+  .d4 { --c: #d2a8ff; }
+  .icon {
+    display: inline-grid; place-items: center; width: 2.2rem; height: 2.2rem; margin-bottom: 0.6rem;
+    border-radius: 8px; font-family: var(--mono); font-weight: 700; font-size: 1rem;
+    color: var(--c); border: 1px solid var(--c);
+  }
+  .dimension h4 { color: var(--c); }
+  .dimension ul { margin: 0; padding-left: 1.1rem; font-size: 0.9rem; }
+  .dimension ul li { margin-bottom: 0.3rem; }
+
   @media (max-width: 800px) {
     .habit { grid-template-columns: 1fr; }
     .jar { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 560px) {
+    .dimensions { grid-template-columns: 1fr; }
+    .bubble { max-width: 100%; }
   }
 </style>

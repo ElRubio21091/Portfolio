@@ -20,6 +20,14 @@ const LOREM_SHORT = [
   'Consectetur adipiscing elit',
   'Sed do eiusmod tempor',
 ];
+// kind: 'received' (frase que me dijeron) o 'said' (frase que dije yo).
+const LOREM_PHRASES = [
+  { text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.', kind: 'received' },
+  { text: 'Sed do eiusmod tempor incididunt ut labore et dolore.', kind: 'said' },
+  { text: 'Ut enim ad minim veniam, quis nostrud exercitation.', kind: 'received' },
+  { text: 'Duis aute irure dolor in reprehenderit in voluptate.', kind: 'said' },
+];
+
 const en = {
   meta: {
     title: 'Raúl | Portfolio',
@@ -97,7 +105,7 @@ const en = {
   },
   habits: {
     title: '7 Habits',
-    intro: 'The first three habits from “The 7 Habits of Highly Effective People” (Stephen R. Covey), applied to my life.',
+    intro: 'The habits from “The 7 Habits of Highly Effective People” (Stephen R. Covey), applied to my life.',
     habitLabel: 'habit',
     proactive: {
       title: 'Be proactive',
@@ -118,6 +126,36 @@ const en = {
         { name: 'Rocks', hint: 'What matters most', items: LOREM_SHORT },
         { name: 'Pebbles', hint: 'Important, but they can wait', items: LOREM_SHORT },
         { name: 'Sand', hint: 'Small things that fill the gaps', items: LOREM_SHORT },
+      ],
+    },
+    winWin: {
+      title: 'Think win-win',
+      subtitle: 'An example of a win-win situation in my life',
+      me: 'I win',
+      other: 'You win',
+      paragraphs: [LOREM],
+    },
+    empathy: {
+      title: 'Seek first to understand, then to be understood',
+      subtitle: 'Empathetic phrases I have received or said',
+      received: 'Received',
+      said: 'Said by me',
+      phrases: LOREM_PHRASES,
+    },
+    synergy: {
+      title: 'Synergize',
+      subtitle: 'An example of synergy in my life',
+      paragraphs: [LOREM],
+    },
+    balance: {
+      title: 'Sharpen the saw',
+      subtitle: 'My personal balance across the 4 dimensions',
+      intro: LOREM,
+      dimensions: [
+        { name: 'Physical', hint: 'Body and health', items: LOREM_SHORT },
+        { name: 'Social / emotional', hint: 'Relationships and feelings', items: LOREM_SHORT },
+        { name: 'Mental', hint: 'Learning and growth', items: LOREM_SHORT },
+        { name: 'Spiritual', hint: 'Values and purpose', items: LOREM_SHORT },
       ],
     },
   },
@@ -223,7 +261,7 @@ const es: Dictionary = {
   },
   habits: {
     title: '7 Hábitos',
-    intro: 'Los tres primeros hábitos de «Los 7 hábitos de la gente altamente efectiva» (Stephen R. Covey), aplicados a mi vida.',
+    intro: 'Los hábitos de «Los 7 hábitos de la gente altamente efectiva» (Stephen R. Covey), aplicados a mi vida.',
     habitLabel: 'hábito',
     proactive: {
       title: 'Sé proactivo',
@@ -244,6 +282,36 @@ const es: Dictionary = {
         { name: 'Rocas', hint: 'Lo más importante', items: LOREM_SHORT },
         { name: 'Piedras', hint: 'Importante, pero puede esperar', items: LOREM_SHORT },
         { name: 'Arena', hint: 'Lo pequeño que rellena los huecos', items: LOREM_SHORT },
+      ],
+    },
+    winWin: {
+      title: 'Piensa en ganar-ganar',
+      subtitle: 'Un ejemplo de ganar-ganar en mi vida',
+      me: 'Yo gano',
+      other: 'Tú ganas',
+      paragraphs: [LOREM],
+    },
+    empathy: {
+      title: 'Busca primero entender, luego ser entendido',
+      subtitle: 'Frases empáticas que he recibido o dicho',
+      received: 'Recibida',
+      said: 'Dicha por mí',
+      phrases: LOREM_PHRASES,
+    },
+    synergy: {
+      title: 'Sinergiza',
+      subtitle: 'Un ejemplo de sinergia en mi vida',
+      paragraphs: [LOREM],
+    },
+    balance: {
+      title: 'Afila la sierra',
+      subtitle: 'Mi equilibrio personal en las 4 dimensiones',
+      intro: LOREM,
+      dimensions: [
+        { name: 'Física', hint: 'Cuerpo y salud', items: LOREM_SHORT },
+        { name: 'Social / emocional', hint: 'Relaciones y emociones', items: LOREM_SHORT },
+        { name: 'Mental', hint: 'Aprendizaje y crecimiento', items: LOREM_SHORT },
+        { name: 'Espiritual', hint: 'Valores y propósito', items: LOREM_SHORT },
       ],
     },
   },
@@ -347,7 +415,7 @@ const ca: Dictionary = {
   },
   habits: {
     title: '7 Hàbits',
-    intro: 'Els tres primers hàbits de «Els 7 hàbits de la gent altament efectiva» (Stephen R. Covey), aplicats a la meva vida.',
+    intro: 'Els hàbits de «Els 7 hàbits de la gent altament efectiva» (Stephen R. Covey), aplicats a la meva vida.',
     habitLabel: 'hàbit',
     proactive: {
       title: 'Sigues proactiu',
@@ -368,6 +436,36 @@ const ca: Dictionary = {
         { name: 'Roques', hint: 'El més important', items: LOREM_SHORT },
         { name: 'Pedres', hint: 'Important, però pot esperar', items: LOREM_SHORT },
         { name: 'Sorra', hint: 'Les coses petites que omplen els buits', items: LOREM_SHORT },
+      ],
+    },
+    winWin: {
+      title: 'Pensa en guanyar-guanyar',
+      subtitle: 'Un exemple de guanyar-guanyar a la meva vida',
+      me: 'Jo guanyo',
+      other: 'Tu guanyes',
+      paragraphs: [LOREM],
+    },
+    empathy: {
+      title: 'Busca primer entendre, després ser entès',
+      subtitle: 'Frases empàtiques que he rebut o dit',
+      received: 'Rebuda',
+      said: 'Dita per mi',
+      phrases: LOREM_PHRASES,
+    },
+    synergy: {
+      title: 'Sinergitza',
+      subtitle: 'Un exemple de sinergia a la meva vida',
+      paragraphs: [LOREM],
+    },
+    balance: {
+      title: 'Esmola la serra',
+      subtitle: 'El meu equilibri personal en les 4 dimensions',
+      intro: LOREM,
+      dimensions: [
+        { name: 'Física', hint: 'Cos i salut', items: LOREM_SHORT },
+        { name: 'Social / emocional', hint: 'Relacions i emocions', items: LOREM_SHORT },
+        { name: 'Mental', hint: 'Aprenentatge i creixement', items: LOREM_SHORT },
+        { name: 'Espiritual', hint: 'Valors i propòsit', items: LOREM_SHORT },
       ],
     },
   },
