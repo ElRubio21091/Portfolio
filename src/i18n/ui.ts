@@ -35,7 +35,7 @@ const en = {
   },
   nav: {
     about: 'about me',
-    cv: 'résumé',
+    cv: 'resume',
     skills: 'skills',
     paradigm: 'paradigm',
     habits: '7 habits',
@@ -47,7 +47,7 @@ const en = {
     hello: 'const greeting = "Hello, world";',
     title: "I'm Raúl,<br />web developer.",
     lead: 'I learn by building things. This is my portfolio.',
-    cta: 'View résumé',
+    cta: 'View resume',
     photoAlt: 'Photo of Raúl',
   },
   about: {
@@ -62,8 +62,8 @@ const en = {
       'I see myself as a <strong>curious, adaptable and committed</strong> person, always willing to learn, take on new challenges and contribute to the team.',
   },
   cv: {
-    title: 'Résumé',
-    text: 'My résumé in Europass format. You can view it or download it as a PDF.',
+    title: 'Resume',
+    text: 'My resume in Europass format. You can view it or download it as a PDF.',
     open: 'Open Europass CV',
     download: 'Download PDF',
   },
