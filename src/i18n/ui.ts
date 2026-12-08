@@ -116,7 +116,6 @@ const en = {
       title: 'Begin with the end in mind',
       subtitle: 'My mission statement',
       text: LOREM,
-      pdf: 'View mission statement (PDF)',
     },
     priorities: {
       title: 'First things first',
@@ -272,7 +271,6 @@ const es: Dictionary = {
       title: 'Empieza con un fin en mente',
       subtitle: 'Mi declaración de misión',
       text: LOREM,
-      pdf: 'Ver declaración de misión (PDF)',
     },
     priorities: {
       title: 'Primero lo primero',
@@ -426,7 +424,6 @@ const ca: Dictionary = {
       title: 'Comença amb una fi en ment',
       subtitle: 'La meva declaració de missió',
       text: LOREM,
-      pdf: 'Veure declaració de missió (PDF)',
     },
     priorities: {
       title: 'Primer el primer',

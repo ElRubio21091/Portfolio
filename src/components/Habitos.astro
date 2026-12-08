@@ -1,11 +1,10 @@
 ---
 // Sección "7 Hábitos" (los 7 hábitos de Stephen R. Covey).
-// Los textos están en src/i18n/ui.ts → habits. El PDF de la misión va en public/mision.pdf.
+// Los textos están en src/i18n/ui.ts → habits.
 import { getLang, useTranslations } from '../i18n/ui';
 
 const t = useTranslations(getLang(Astro.currentLocale));
 const h = t.habits;
-const pdfMision = '/mision.pdf';
 const texturas = ['rocks', 'pebbles', 'sand'];
 // Iconos de las 4 dimensiones: física, social/emocional, mental, espiritual.
 const iconos = ['♥', '☺', '{ }', '✦'];
@@ -48,7 +47,6 @@ const iconos = ['♥', '☺', '{ }', '✦'];
         </div>
         <blockquote>{h.mission.text}</blockquote>
       </figure>
-      <a class="btn" href={pdfMision} target="_blank" rel="noopener">{h.mission.pdf}</a>
     </div>
   </article>
 
@@ -229,12 +227,6 @@ const iconos = ['♥', '☺', '{ }', '✦'];
     content: '“'; position: absolute; left: 0.5rem; top: 0.2rem;
     font-size: 2.5rem; color: var(--accent); font-style: normal; line-height: 1;
   }
-  .btn {
-    display: inline-block; padding: 0.7rem 1.2rem; border-radius: 6px;
-    background: var(--accent); color: #0d1117; border: 1px solid var(--accent);
-    font-family: var(--mono); font-weight: 700; font-size: 0.9rem; text-decoration: none;
-  }
-  .btn:hover { filter: brightness(1.1); }
 
   /* Hábito 3: rocas, piedras y arena */
   .priorities-intro { color: var(--muted); }
