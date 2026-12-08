@@ -1,6 +1,6 @@
 ---
 import { getRelativeLocaleUrl } from 'astro:i18n';
-import { languages, getLang, useTranslations, type Lang } from '../i18n/ui';
+import { languages, getLang, useTranslations, contact, type Lang } from '../i18n/ui';
 
 const lang = getLang(Astro.currentLocale);
 const t = useTranslations(lang);
@@ -75,6 +75,8 @@ const langCodes = Object.keys(languages) as Lang[];
         font-family: var(--mono); font-size: 0.85rem;
         border-top: 1px solid var(--line);
       }
+      footer a { color: var(--muted); }
+      footer a:hover { color: var(--accent); }
     </style>
   </head>
   <body>
@@ -105,6 +107,10 @@ const langCodes = Object.keys(languages) as Lang[];
       </nav>
     </header>
     <slot />
-    <footer>© {new Date().getFullYear()} Raúl</footer>
+    <footer>
+      © {new Date().getFullYear()} Raúl{' · '}
+      <a href={`mailto:${contact.email}`}>{contact.email}</a>{' · '}
+      <a href={contact.github} target="_blank" rel="noopener">GitHub</a>
+    </footer>
   </body>
 </html>

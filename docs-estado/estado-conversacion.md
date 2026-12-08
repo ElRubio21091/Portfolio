@@ -42,6 +42,10 @@ _Última actualización: 2026-12-08_
 18. El usuario pasó sus textos de los 7 hábitos (en español). Colocados en `ui.ts` → `habits` con correcciones ortográficas leves, traducidos a EN y CA por Claude, y eliminadas las constantes `LOREM*`. Claude redactó dos textos que faltaban (introducciones de los hábitos 3 y 7) y dividió el ejemplo de proactividad en 2 párrafos. Comprobado: las 3 páginas cargan sin lorem ni errores. Sin commit.
 19. El usuario no quiere mostrar quién dijo cada frase del hábito 5.
 20. El usuario **no quiere PDF de la misión** (aunque la tarea lo pida): se quitó el botón, `pdfMision`, el CSS `.btn` y el campo `pdf` de `ui.ts`; la misión queda solo como texto. Además, **palabras clave resaltadas** con `<strong>` en los textos de los hábitos (24 por idioma); `Habitos.astro` ahora pinta esos textos con `set:html` y `.habit :global(strong)` usa el mismo subrayado que "Sobre mí". Comprobado en el navegador. Sin commit.
+21. A petición del usuario, commits separados (sin atribución): `86ea9f0` resume, `3e0bb11` quitar PDF de la misión, `d318347` textos de los hábitos, `dca1000` palabras clave, `59ecfcd` docs. Push: lo hace el usuario.
+22. El usuario hizo el push. Pregunta cómo publicar gratis para entregarlo a la profesora: se recomienda Vercel o Netlify conectado al repo de GitHub (GitHub Pages necesitaría `base: '/Portfolio'` y rompería las rutas absolutas como `/foto.jpg`).
+23. El usuario **publicó el portfolio en Vercel** (se actualiza con cada push a `main`) y **entregó la tarea** a la profesora de HIPO.
+24. El usuario subió `public/cv-europass.pdf` (uno antiguo, provisional; sin commit). A petición suya se añadió **contacto**: email `21raulyyo@gmail.com` y GitHub `https://github.com/ElRubio21091` (sin LinkedIn, no tiene). Datos en `contact` de `ui.ts`; enlaces con iconos bajo el botón del inicio (`Home.astro`, `.contact`) y en el footer (`Layout.astro`). Servidor reiniciado por CSS viejo (pid 27084). Comprobado en el navegador. Sin commit.
 
 ## Próximos pasos
 - El usuario revisa los textos de los hábitos (sobre todo las 2 introducciones redactadas por Claude, las traducciones y las palabras resaltadas).

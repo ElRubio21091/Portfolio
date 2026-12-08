@@ -36,18 +36,18 @@ Orden de secciones en la página: Inicio → Sobre mí → Currículum → Habil
 ## Pendientes detectados
 - [x] ~~7 Hábitos con lorem ipsum~~ → textos reales del usuario en en/es/ca (sin commit). Pendiente: el usuario revisa las introducciones de los hábitos 3 y 7 (redactadas por Claude) y las traducciones.
 - [x] ~~`public/mision.pdf`~~ → el usuario decidió no usar PDF: la misión queda solo como texto (botón quitado).
-- [ ] El portfolio aún no está publicado en internet (la tarea pide el enlace).
+- [x] ~~Publicar en internet~~ → publicado en **Vercel** (despliegue automático con cada push a `main`). Tarea 7HHEP entregada.
 - [x] ~~Traducción en / es / ca~~ → implementada y **probada** en el navegador (las 3 páginas dan 200, `lang` correcto, selector marca el idioma actual, sin errores en consola). Falta que el usuario **revise las traducciones** al inglés y catalán.
 - [x] ~~"Diseño de Aplicaciones Web"~~ → corregido a **Desarrollo de Aplicaciones Web (DAW)** en los 3 idiomas.
 - [ ] CV: un único `cv-europass.pdf` para los 3 idiomas; si hay versiones por idioma, enlazar la que toque.
 - [ ] Ids de sección (`#sobre-mi`, `#habilidades`…) siguen en español en los 3 idiomas (no afecta al usuario).
-- [ ] **Falta `public/cv-europass.pdf`** — los botones de Currículum apuntan a él.
+- [x] ~~Falta `public/cv-europass.pdf`~~ → subido por el usuario (versión antigua y provisional; pendiente de actualizar).
 - [x] ~~Proyecto personal con datos de ejemplo~~ → ahora Gestor Multimedia RRM.
 - [ ] Portada real del proyecto (por ahora caja "RRM" en CSS; el usuario la pensará).
 - [ ] Imágenes duplicadas sueltas en la raíz de `public/` (`javascript.jpg`, `html.png`, `idiomas.png`, `inteligente.png`, `motivacion.png`) que no se usan — posibles restos a limpiar.
 - [ ] `public/desktop.ini` (archivo de Windows) se publicaría con el sitio.
 - [x] ~~`package.json` se llamaba `helpless-hubble`~~ → ahora `raul-portfolio`.
-- [ ] Sin enlaces de contacto (email, GitHub, LinkedIn).
+- [x] ~~Sin enlaces de contacto~~ → email y GitHub en el inicio y en el footer (`contact` en `ui.ts`). Sin LinkedIn (el usuario aún no tiene).
 - [x] ~~Cambios sin commitear~~ → commit local "Traducción en/es/ca, proyecto RRM y docs de estado" (**sin push**).
 
 ## Historial (git)
@@ -59,7 +59,13 @@ Orden de secciones en la página: Inicio → Sobre mí → Currículum → Habil
 - `46a6936` Traducción en/es/ca, proyecto RRM y docs de estado — push hecho por el usuario
 - `88fd311` Añadir sección 7 Hábitos: proactividad, misión y prioridades
 - `5ea52d2` Añadir hábitos 4-7: ganar-ganar, empatía, sinergia y equilibrio personal
-- _(siguiente)_ Actualizar docs de estado — estos 3 últimos pendientes de push (lo hace el usuario)
+- `caff4dd` Actualizar docs de estado
+- `86ea9f0` Cambiar résumé por resume en la versión inglesa
+- `3e0bb11` Quitar el PDF de la declaración de misión (queda solo el texto)
+- `d318347` Añadir los textos reales de los 7 hábitos en en/es/ca
+- `dca1000` Resaltar palabras clave en los textos de los hábitos
+- `59ecfcd` Actualizar docs de estado
+- Push pendiente desde `88fd311` si el usuario no lo ha hecho (lo hace él).
 
 ## Cómo encender y probar
 1. `npm install` (solo la primera vez o si cambia `package.json`).

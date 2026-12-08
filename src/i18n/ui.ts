@@ -12,6 +12,13 @@ export const languages = {
 export type Lang = keyof typeof languages;
 export const defaultLang: Lang = 'en';
 
+// Datos de contacto (iguales en todos los idiomas).
+export const contact = {
+  email: '21raulyyo@gmail.com',
+  github: 'https://github.com/ElRubio21091',
+  githubLabel: 'github.com/ElRubio21091',
+};
+
 // Hábito 5 (empathy.phrases) → kind: 'received' (frase que me dijeron) o 'said' (frase que dije yo).
 
 const en = {
