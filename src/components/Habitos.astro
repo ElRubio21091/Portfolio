@@ -1,6 +1,6 @@
 ---
 // Sección "7 Hábitos" (los 7 hábitos de Stephen R. Covey).
-// Los textos están en src/i18n/ui.ts → habits.
+// Los textos están en src/i18n/ui.ts → habits. Las palabras clave van en <strong> (se pinta con set:html).
 import { getLang, useTranslations } from '../i18n/ui';
 
 const t = useTranslations(getLang(Astro.currentLocale));
@@ -25,7 +25,7 @@ const iconos = ['♥', '☺', '{ }', '✦'];
       </div>
     </header>
     <div class="habit-body story">
-      {h.proactive.paragraphs.map((p) => <p>{p}</p>)}
+      {h.proactive.paragraphs.map((p) => <p set:html={p} />)}
     </div>
   </article>
 
@@ -45,7 +45,7 @@ const iconos = ['♥', '☺', '{ }', '✦'];
           <span class="dot"></span><span class="dot"></span><span class="dot"></span>
           <span class="file">mission.md</span>
         </div>
-        <blockquote>{h.mission.text}</blockquote>
+        <blockquote set:html={h.mission.text} />
       </figure>
     </div>
   </article>
@@ -61,7 +61,7 @@ const iconos = ['♥', '☺', '{ }', '✦'];
       </div>
     </header>
     <div class="habit-body">
-      <p class="priorities-intro">{h.priorities.intro}</p>
+      <p class="priorities-intro" set:html={h.priorities.intro} />
       <ol class="jar">
         {
           h.priorities.levels.map((nivel, i) => (
@@ -73,7 +73,7 @@ const iconos = ['♥', '☺', '{ }', '✦'];
                 </h4>
                 <p class="hint">{nivel.hint}</p>
                 <ul>
-                  {nivel.items.map((item) => <li>{item}</li>)}
+                  {nivel.items.map((item) => <li set:html={item} />)}
                 </ul>
               </div>
             </li>
@@ -100,7 +100,7 @@ const iconos = ['♥', '☺', '{ }', '✦'];
         <span class="win">✔ {h.winWin.other}</span>
       </div>
       <div class="story">
-        {h.winWin.paragraphs.map((p) => <p>{p}</p>)}
+        {h.winWin.paragraphs.map((p) => <p set:html={p} />)}
       </div>
     </div>
   </article>
@@ -121,7 +121,7 @@ const iconos = ['♥', '☺', '{ }', '✦'];
           h.empathy.phrases.map((f) => (
             <li class={`bubble ${f.kind === 'said' ? 'said' : 'received'}`}>
               <span class="who">{f.kind === 'said' ? h.empathy.said : h.empathy.received}</span>
-              <q>{f.text}</q>
+              <q set:html={f.text} />
             </li>
           ))
         }
@@ -142,7 +142,7 @@ const iconos = ['♥', '☺', '{ }', '✦'];
     <div class="habit-body">
       <p class="formula" aria-hidden="true">1 + 1 = <span>3</span></p>
       <div class="story">
-        {h.synergy.paragraphs.map((p) => <p>{p}</p>)}
+        {h.synergy.paragraphs.map((p) => <p set:html={p} />)}
       </div>
     </div>
   </article>
@@ -158,7 +158,7 @@ const iconos = ['♥', '☺', '{ }', '✦'];
       </div>
     </header>
     <div class="habit-body">
-      <p class="priorities-intro">{h.balance.intro}</p>
+      <p class="priorities-intro" set:html={h.balance.intro} />
       <ul class="dimensions">
         {
           h.balance.dimensions.map((d, i) => (
@@ -167,7 +167,7 @@ const iconos = ['♥', '☺', '{ }', '✦'];
               <h4>{d.name}</h4>
               <p class="hint">{d.hint}</p>
               <ul>
-                {d.items.map((item) => <li>{item}</li>)}
+                {d.items.map((item) => <li set:html={item} />)}
               </ul>
             </li>
           ))
@@ -226,6 +226,11 @@ const iconos = ['♥', '☺', '{ }', '✦'];
   blockquote::before {
     content: '“'; position: absolute; left: 0.5rem; top: 0.2rem;
     font-size: 2.5rem; color: var(--accent); font-style: normal; line-height: 1;
+  }
+  /* Palabras clave: llegan como HTML (set:html), por eso :global */
+  .habit :global(strong) {
+    color: var(--text); font-weight: 600;
+    background: linear-gradient(transparent 60%, rgba(121, 192, 255, 0.25) 60%);
   }
 
   /* Hábito 3: rocas, piedras y arena */
