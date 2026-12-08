@@ -1,6 +1,6 @@
 # Estado de la conversación
 
-_Última actualización: 2026-12-07_
+_Última actualización: 2026-12-08_
 
 ## Reglas de trabajo acordadas
 - **Nunca añadir a Claude como coautor** (`Co-Authored-By`) ni ninguna atribución en commits o PRs.
@@ -36,10 +36,16 @@ _Última actualización: 2026-12-07_
 
 16. El usuario pidió commits separados por tarea (él hace el push): `88fd311` hábitos 1-3, `5ea52d2` hábitos 4-7, y un commit final con estos docs. Se explicó cómo encender y probar el portfolio (ver `estado-portfolio.md` → "Cómo encender y probar").
 
+## Sesión 2026-12-08
+17. A petición del usuario, en la versión inglesa "résumé" pasa a **"resume" sin acentos** (menú, botón del inicio, título y texto del CV en `ui.ts`). Comprobado en el navegador. Sin commit.
+
+18. El usuario pasó sus textos de los 7 hábitos (en español). Colocados en `ui.ts` → `habits` con correcciones ortográficas leves, traducidos a EN y CA por Claude, y eliminadas las constantes `LOREM*`. Claude redactó dos textos que faltaban (introducciones de los hábitos 3 y 7) y dividió el ejemplo de proactividad en 2 párrafos. Comprobado: las 3 páginas cargan sin lorem ni errores. Sin commit.
+19. El usuario no quiere mostrar quién dijo cada frase del hábito 5.
+20. El usuario **no quiere PDF de la misión** (aunque la tarea lo pida): se quitó el botón, `pdfMision`, el CSS `.btn` y el campo `pdf` de `ui.ts`; la misión queda solo como texto. Además, **palabras clave resaltadas** con `<strong>` en los textos de los hábitos (24 por idioma); `Habitos.astro` ahora pinta esos textos con `set:html` y `.habit :global(strong)` usa el mismo subrayado que "Sobre mí". Comprobado en el navegador. Sin commit.
+
 ## Próximos pasos
-- El usuario hace el push de los 3 commits.
-- El usuario escribe sus textos de los 7 hábitos y aporta `public/mision.pdf`.
+- El usuario revisa los textos de los hábitos (sobre todo las 2 introducciones redactadas por Claude, las traducciones y las palabras resaltadas).
+- El usuario hace el push de los 3 commits (si no lo ha hecho ya).
 - Que el usuario revise las traducciones al inglés y catalán.
 - Publicar el portfolio en internet (las tareas piden el enlace).
-- Resto de pendientes de `estado-portfolio.md` (CV en PDF, limpieza de `public/`, contacto, portada real).
 - Después: resto de pendientes de `estado-portfolio.md` (CV en PDF, limpieza de `public/`, contacto, portada real).

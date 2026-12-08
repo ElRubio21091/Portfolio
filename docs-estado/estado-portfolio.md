@@ -18,7 +18,7 @@ _Última actualización: 2026-12-07_
 | `src/pages/index.astro`, `es/index.astro`, `ca/index.astro` | Solo montan `<Home />`; el idioma sale de `Astro.currentLocale`. |
 | `src/components/Habilidades.astro` | Habilidades técnicas (JavaScript, HTML, C#, Idiomas) y personales (4 tarjetas). |
 | `src/components/Paradigma.astro` | Pirámide de principios personales en 3 niveles (cima / crecimiento / cimientos). |
-| `src/components/Habitos.astro` | Sección **7 Hábitos** (tarea 7HHEP, Covey): 01 Sé proactivo (ejemplo personal), 02 Empieza con un fin en mente (misión en caja tipo editor `mission.md` + botón a `/mision.pdf`), 03 Primero lo primero (rocas / piedras / arena en 3 tarjetas con textura CSS), 04 Ganar-ganar (insignias "Yo gano + Tú ganas" + historia), 05 Entender primero (frases empáticas como chat: `kind: 'received'` a la izquierda / `'said'` a la derecha), 06 Sinergia ("1 + 1 = 3" + historia), 07 Afila la sierra (equilibrio personal: 4 tarjetas física / social-emocional / mental / espiritual). **Textos aún en lorem ipsum** (`habits` en `ui.ts`). |
+| `src/components/Habitos.astro` | Sección **7 Hábitos** (tarea 7HHEP, Covey): 01 Sé proactivo (ejemplo personal), 02 Empieza con un fin en mente (misión en caja tipo editor `mission.md`, sin PDF), 03 Primero lo primero (rocas / piedras / arena en 3 tarjetas con textura CSS), 04 Ganar-ganar (insignias "Yo gano + Tú ganas" + historia), 05 Entender primero (frases empáticas como chat: `kind: 'received'` a la izquierda / `'said'` a la derecha), 06 Sinergia ("1 + 1 = 3" + historia), 07 Afila la sierra (equilibrio personal: 4 tarjetas física / social-emocional / mental / espiritual). Textos reales del usuario en `habits` de `ui.ts`, con palabras clave en `<strong>` (se pintan con `set:html`). |
 | `src/components/ProyectoPersonal.astro` | Tarjeta del proyecto personal: **Gestor Multimedia RRM** (app Android en Flutter/Dart/Kotlin/SQLite), botón "Ver en GitHub" → https://github.com/ElRubio21091/GestorMultimediaRRM. Sin imagen: muestra una **caja "RRM"** hecha con CSS (campo `imagen: ''`; al poner una ruta se usa la imagen). |
 | `src/components/Certificados.astro` | Rejilla con 7 certificados (ClauTIC 2019–2025 y Lectura en Voz Alta 2017). |
 
@@ -34,8 +34,8 @@ Orden de secciones en la página: Inicio → Sobre mí → Currículum → Habil
 - **Idiomas: inglés (por defecto), español y catalán.** Todo texto nuevo debe añadirse en los tres en `src/i18n/ui.ts`.
 
 ## Pendientes detectados
-- [ ] **7 Hábitos:** el usuario debe escribir sus textos de los 7 hábitos (proactividad, misión, rocas/piedras/arena, ganar-ganar, frases empáticas, sinergia, equilibrio en 4 dimensiones) en en/es/ca en `ui.ts` → `habits` (ahora `LOREM`, `LOREM_SHORT`, `LOREM_PHRASES`).
-- [ ] **Falta `public/mision.pdf`** (PDF de la declaración de misión; también hay que entregarlo en la tarea junto al enlace del portfolio).
+- [x] ~~7 Hábitos con lorem ipsum~~ → textos reales del usuario en en/es/ca (sin commit). Pendiente: el usuario revisa las introducciones de los hábitos 3 y 7 (redactadas por Claude) y las traducciones.
+- [x] ~~`public/mision.pdf`~~ → el usuario decidió no usar PDF: la misión queda solo como texto (botón quitado).
 - [ ] El portfolio aún no está publicado en internet (la tarea pide el enlace).
 - [x] ~~Traducción en / es / ca~~ → implementada y **probada** en el navegador (las 3 páginas dan 200, `lang` correcto, selector marca el idioma actual, sin errores en consola). Falta que el usuario **revise las traducciones** al inglés y catalán.
 - [x] ~~"Diseño de Aplicaciones Web"~~ → corregido a **Desarrollo de Aplicaciones Web (DAW)** en los 3 idiomas.
