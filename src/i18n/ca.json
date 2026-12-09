@@ -254,6 +254,12 @@
     "intro": "Formació i cursos que he completat. Fes clic en un per veure'l en gran.",
     "altPrefix": "Certificat",
     "titles": [
+      "Introducció a la programació orientada a objectes en Java",
+      "Introducció a l'administració de bases de dades amb MySQL",
+      "Introducció a HTML, CSS, XML i JSON",
+      "Administració bàsica en Windows Server Core 2022",
+      "Sostenibilitat aplicada al sistema productiu (en anglès)",
+      "Itinerari personal per a l'ocupabilitat I (IPO1, en anglès)",
       "V7 · Creació de videojocs amb Unity (avançat, projectes)",
       "V6 · Creació de videojocs amb Unity (intermedi)",
       "V5 · Creació de videojocs amb Unity (inicial)",

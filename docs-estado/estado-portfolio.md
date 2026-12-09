@@ -21,14 +21,14 @@ _Última actualización: 2026-12-09_
 | `src/components/Paradigma.astro` | Pirámide de principios personales en 3 niveles (cima / crecimiento / cimientos). |
 | `src/components/Habitos.astro` | Sección **7 Hábitos** (tarea 7HHEP, Covey): 01 Sé proactivo (ejemplo personal), 02 Empieza con un fin en mente (misión en caja tipo editor `mission.md`, sin PDF), 03 Primero lo primero (rocas / piedras / arena en 3 tarjetas con textura CSS), 04 Ganar-ganar (insignias "Yo gano + Tú ganas" + historia), 05 Entender primero (frases empáticas como chat: `kind: 'received'` a la izquierda / `'said'` a la derecha), 06 Sinergia ("1 + 1 = 3" + historia), 07 Afila la sierra (equilibrio personal: 4 tarjetas física / social-emocional / mental / espiritual). Textos reales del usuario en `habits` de los JSON de idioma, con palabras clave en `<strong>` (se pintan con `set:html`). |
 | `src/components/ProyectoPersonal.astro` | Tarjeta del proyecto personal: **Gestor Multimedia RRM** (app Android en Flutter/Dart/Kotlin/SQLite), botón "Ver en GitHub" → https://github.com/ElRubio21091/GestorMultimediaRRM. Sin imagen: muestra una **caja "RRM"** hecha con CSS (campo `imagen: ''`; al poner una ruta se usa la imagen). |
-| `src/components/Certificados.astro` | Rejilla con 7 certificados (ClauTIC 2019–2025 y Lectura en Voz Alta 2017). |
+| `src/components/Certificados.astro` | Rejilla con 13 certificados: 6 de DAW 1 (Institut Sa Palomera, 2026: Java POO, MySQL, HTML/CSS/XML/JSON, Windows Server, Sostenibilidad, IPO1), 6 de ClauTIC (2019–2025) y Lectura en Voz Alta (2017). Entidad y horas en el componente; títulos en los JSON (mismo orden). |
 
 Orden de secciones en la página: Inicio → Sobre mí → Currículum → Habilidades → Paradigma → 7 Hábitos → Proyecto → Certificados.
 
 ## Recursos en `public/`
 - `foto.jpg` ✅
 - `habilidades/` ✅ (8 imágenes, todas las referenciadas existen)
-- `certificados/` ✅ (7 imágenes, todas las referenciadas existen)
+- `certificados/` ✅ (13 imágenes, todas las referenciadas existen; `java-javascript.jpg` es en realidad el de POO en Java)
 - `favicon.svg`, `favicon.ico` ✅
 
 ## Requisitos acordados

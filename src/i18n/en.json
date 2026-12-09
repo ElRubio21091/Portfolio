@@ -254,6 +254,12 @@
     "intro": "Training and courses I have completed. Click one to see it full size.",
     "altPrefix": "Certificate",
     "titles": [
+      "Introduction to object-oriented programming in Java",
+      "Introduction to database administration with MySQL",
+      "Introduction to HTML, CSS, XML and JSON",
+      "Basic administration of Windows Server Core 2022",
+      "Sustainability Applied to the Production System",
+      "Personal Employability Path I (IPO1)",
       "V7 · Video game creation with Unity (advanced, projects)",
       "V6 · Video game creation with Unity (intermediate)",
       "V5 · Video game creation with Unity (beginner)",

@@ -4,8 +4,16 @@ import { getLang, useTranslations } from '../i18n/ui';
 const t = useTranslations(getLang(Astro.currentLocale));
 
 // Añade aquí tus certificados. Imágenes en public/certificados/
-// Los títulos traducidos están en src/i18n/ui.ts (certificates.titles), en este mismo orden.
+// Los títulos traducidos están en src/i18n/en.json, es.json y ca.json (certificates.titles), en este mismo orden.
 const datos = [
+  // DAW 1 · Institut Sa Palomera (Blanes)
+  { entidad: 'Oracle Academy · 48 h', anio: '2026', archivo: 'java-javascript.jpg' },
+  { entidad: 'Oracle Academy · 87 h', anio: '2026', archivo: 'base-de-dades.jpg' },
+  { entidad: 'Microsoft Imagine Academy · 12 h', anio: '2026', archivo: 'html-css-xml-json.jpg' },
+  { entidad: 'Microsoft Imagine Academy · 25 h', anio: '2026', archivo: 'sistemas.jpg' },
+  { entidad: 'Institut Sa Palomera · 33 h', anio: '2026', archivo: 'sustanability.jpg' },
+  { entidad: 'Institut Sa Palomera · 99 h', anio: '2026', archivo: 'hipo1.jpg' },
+  // Anteriores
   { entidad: 'ClauTIC', anio: '2025', archivo: 'v7-unity-avanzado.jpg' },
   { entidad: 'ClauTIC', anio: '2024', archivo: 'v6-unity-intermedio.jpg' },
   { entidad: 'ClauTIC', anio: '2023', archivo: 'v5-unity-inicial.jpg' },
