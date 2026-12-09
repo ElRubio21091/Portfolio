@@ -45,7 +45,11 @@ _Última actualización: 2026-12-08_
 21. A petición del usuario, commits separados (sin atribución): `86ea9f0` resume, `3e0bb11` quitar PDF de la misión, `d318347` textos de los hábitos, `dca1000` palabras clave, `59ecfcd` docs. Push: lo hace el usuario.
 22. El usuario hizo el push. Pregunta cómo publicar gratis para entregarlo a la profesora: se recomienda Vercel o Netlify conectado al repo de GitHub (GitHub Pages necesitaría `base: '/Portfolio'` y rompería las rutas absolutas como `/foto.jpg`).
 23. El usuario **publicó el portfolio en Vercel** (se actualiza con cada push a `main`) y **entregó la tarea** a la profesora de HIPO.
-24. El usuario subió `public/cv-europass.pdf` (uno antiguo, provisional; sin commit). A petición suya se añadió **contacto**: email `21raulyyo@gmail.com` y GitHub `https://github.com/ElRubio21091` (sin LinkedIn, no tiene). Datos en `contact` de `ui.ts`; enlaces con iconos bajo el botón del inicio (`Home.astro`, `.contact`) y en el footer (`Layout.astro`). Servidor reiniciado por CSS viejo (pid 27084). Comprobado en el navegador. Sin commit.
+24. El usuario subió `public/cv-europass.pdf` (uno antiguo, provisional; sin commit). A petición suya se añadió **contacto**: email `21raulyyo@gmail.com` y GitHub `https://github.com/ElRubio21091` (sin LinkedIn, no tiene). Datos en `contact` de `ui.ts`; enlaces con iconos bajo el botón del inicio (`Home.astro`, `.contact`) y en el footer (`Layout.astro`). Servidor reiniciado por CSS viejo (pid 27084). Comprobado en el navegador.
+25. Commit `250cf34` "Añadir CV Europass, enlaces de contacto (email y GitHub) y actualizar docs de estado" (sin atribución). Push: lo hace el usuario; Vercel lo publica solo.
+
+## Sesión 2026-12-09
+26. El usuario preguntó por usar JSON por idioma; se explicaron ventajas e inconvenientes y aprobó migrar. Hecho: textos movidos a `src/i18n/en.json`, `es.json`, `ca.json` (generados automáticamente desde el `ui.ts` anterior); `ui.ts` ahora solo importa los JSON y mantiene `languages`, `contact`, `getLang()` y `useTranslations()`. Los componentes no cambian. Comprobado: `npm run build` OK y el HTML generado de las 3 páginas es **idéntico byte a byte** al de antes; navegador OK. Servidor de desarrollo arrancado de nuevo (pid 26340). Sin commit.
 
 ## Próximos pasos
 - El usuario revisa los textos de los hábitos (sobre todo las 2 introducciones redactadas por Claude, las traducciones y las palabras resaltadas).

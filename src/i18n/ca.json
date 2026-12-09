@@ -1,0 +1,266 @@
+{
+  "meta": {
+    "title": "Raúl | Portfolio",
+    "description": "Portfolio del Raúl, desenvolupador web."
+  },
+  "nav": {
+    "about": "sobre mi",
+    "cv": "currículum",
+    "skills": "habilitats",
+    "paradigm": "paradigma",
+    "habits": "7 hàbits",
+    "project": "projecte",
+    "certificates": "certificats",
+    "language": "Idioma"
+  },
+  "hero": {
+    "hello": "const salutacio = \"Hola, món\";",
+    "title": "Sóc el Raúl,<br />desenvolupador web.",
+    "lead": "Aprenc construint coses. Aquest és el meu portfolio.",
+    "cta": "Veure currículum",
+    "photoAlt": "Foto del Raúl"
+  },
+  "about": {
+    "title": "Sobre mi",
+    "paragraphs": [
+      "Sóc una persona <strong>motivada i treballadora</strong>: m'agrada donar el millor de mi, ja sigui completant una tasca o resolent un problema. Gaudeixo <strong>ajudant els altres</strong>, aprenent coses noves i afrontant reptes per millorar una mica cada dia.",
+      "Vaig estudiar <strong>Desenvolupament d'Aplicacions Web (DAW)</strong> a <strong>SA Palomera</strong>, on vaig construir una base sòlida en <strong>desenvolupament web, programació i resolució de problemes</strong>. També vaig cursar <strong>Desenvolupament de Videojocs</strong> en una acadèmia de programació, cosa que em va permetre explorar el meu interès per la programació, la creativitat i les tecnologies interactives.",
+      "Tot va començar de petit amb <strong>Scratch</strong>: vaig descobrir que divertit és crear coses amb codi i entendre com encaixen les peces d'un programa. Des d'aleshores, programar s'ha convertit en una part important dels meus interessos i dels meus objectius professionals.",
+      "Vinc d'una <strong>família de programadors i dissenyadors web</strong>: el meu germà, el meu cosí i el meu oncle treballen al sector. El seu exemple m'ha inspirat a continuar desenvolupant les meves habilitats i a construir una carrera en tecnologia i desenvolupament de programari."
+    ],
+    "closing": "Em considero una persona <strong>curiosa, adaptable i compromesa</strong>, sempre disposada a aprendre, assumir nous reptes i aportar a l'equip."
+  },
+  "cv": {
+    "title": "Currículum",
+    "text": "El meu currículum en format Europass. Pots veure'l o descarregar-lo en PDF.",
+    "open": "Obrir CV Europass",
+    "download": "Descarregar PDF"
+  },
+  "skills": {
+    "title": "Habilitats",
+    "technical": "// tècniques",
+    "personal": "// personals",
+    "technicalItems": [
+      {
+        "nombre": "JavaScript"
+      },
+      {
+        "nombre": "HTML"
+      },
+      {
+        "nombre": "C#"
+      },
+      {
+        "nombre": "Idiomes",
+        "detalle": "Castellà · Català · Anglès"
+      }
+    ],
+    "personalItems": [
+      {
+        "nombre": "Treball intel·ligent",
+        "detalle": "Organitzo i prioritzo per treballar millor, no només més."
+      },
+      {
+        "nombre": "Bona comunicació",
+        "detalle": "M'explico amb claredat i sé escoltar."
+      },
+      {
+        "nombre": "Em motivo fàcilment",
+        "detalle": "Un repte nou em dona energia per començar."
+      },
+      {
+        "nombre": "Atenció al detall",
+        "detalle": "Reviso el que faig fins que queda bé."
+      }
+    ]
+  },
+  "paradigm": {
+    "title": "Paradigma personal",
+    "intro": "Els meus principis, ordenats en tres nivells: el de baix sosté el de dalt.",
+    "levels": [
+      {
+        "etiqueta": "cim",
+        "puntos": [
+          "Sigues sempre puntual."
+        ]
+      },
+      {
+        "etiqueta": "creixement",
+        "puntos": [
+          "Desenvolupa i enforteix les teves passions.",
+          "Una bona actitud és la clau de l'èxit."
+        ]
+      },
+      {
+        "etiqueta": "fonaments",
+        "puntos": [
+          "Fes exercici, menja bé i cuida els qui consideres família.",
+          "Treballant en equip, els somnis es compleixen.",
+          "Viu i deixa viure."
+        ]
+      }
+    ]
+  },
+  "habits": {
+    "title": "7 Hàbits",
+    "intro": "Els hàbits de «Els 7 hàbits de la gent altament efectiva» (Stephen R. Covey), aplicats a la meva vida.",
+    "habitLabel": "hàbit",
+    "proactive": {
+      "title": "Sigues proactiu",
+      "subtitle": "Un exemple de proactivitat a la meva vida",
+      "paragraphs": [
+        "A les pràctiques normalment m'encarreguen arreglar errors de webs de clients o afegir funcionalitats a un programa que estem desenvolupant. En una d'aquestes webs, Delite, s'utilitzaven <strong>mètodes i codi molt antiquats</strong> per generar els PDF. En veure la situació, el meu cap em va dir que, com que funcionava, <strong>ho deixés com estava</strong>.",
+        "Però jo sabia que això <strong>portaria problemes molt aviat</strong>, així que vaig decidir <strong>migrar a una altra llibreria i refer del tot el sistema de generació de PDF</strong>. Gràcies a això, ara fem servir aquest sistema a <strong>totes les webs de clients</strong>."
+      ]
+    },
+    "mission": {
+      "title": "Comença amb una fi en ment",
+      "subtitle": "La meva declaració de missió",
+      "text": "Vull ser algú de qui la gent <strong>es pugui refiar</strong> i amb qui se senti còmoda; algú a qui puguis explicar les teves pors i les teves rareses i que, en lloc d'assenyalar-te i mirar-te malament, et tracti amb <strong>proximitat i comprensió</strong>. També vull ser <strong>un exemple a seguir</strong> per als meus futurs fills i per a qui em coneix, perquè sàpiguen tractar el món amb <strong>respecte i alegria</strong> cap a les coses que apreciem d'aquesta vida i busquin sempre la convivència. Per això, em comprometo a <strong>escoltar, a entendre, a tractar tothom amb respecte</strong> i a <strong>regalar un somriure</strong> a qui el necessiti."
+    },
+    "priorities": {
+      "title": "Primer el primer",
+      "subtitle": "Les meves prioritats: roques, pedres i sorra",
+      "intro": "Si omples un pot primer de sorra, les roques ja no hi caben; si <strong>comences per les roques</strong>, tota la resta troba el seu lloc. Així ordeno el que importa a la meva vida.",
+      "levels": [
+        {
+          "name": "Roques",
+          "hint": "El més important",
+          "items": [
+            "Educació",
+            "Respecte",
+            "Salut",
+            "Família",
+            "Amistats",
+            "Estudis",
+            "Seguretat"
+          ]
+        },
+        {
+          "name": "Pedres",
+          "hint": "Important, però pot esperar",
+          "items": [
+            "Esport",
+            "Contactes",
+            "Projectes personals",
+            "Hobbies"
+          ]
+        },
+        {
+          "name": "Sorra",
+          "hint": "Les coses petites que omplen els buits",
+          "items": [
+            "Un pijama i un llit còmodes",
+            "El got de llet o el cafè del matí, amb algun croissant de tant en tant",
+            "Videojocs, sèries o franquícies que m'apassionen",
+            "Vídeos i imatges divertides que em treuen un somriure (memes)"
+          ]
+        }
+      ]
+    },
+    "winWin": {
+      "title": "Pensa en guanyar-guanyar",
+      "subtitle": "Un exemple de guanyar-guanyar a la meva vida",
+      "me": "Jo guanyo",
+      "other": "Tu guanyes",
+      "paragraphs": [
+        "Sovint surten jocs molt divertits o interessants que el meu germà i jo volem jugar, però són molt cars. Per això acostumem a acordar <strong>pagar-los a mitges</strong> i aprofitar Steam Família perquè tots dos els puguem jugar per <strong>la meitat de preu</strong>. Si el joc ens agrada molt i volem jugar-hi junts, després el comprem també per a l'altre compte de Steam."
+      ]
+    },
+    "empathy": {
+      "title": "Busca primer entendre, després ser entès",
+      "subtitle": "Frases empàtiques que he rebut o dit",
+      "received": "Rebuda",
+      "said": "Dita per mi",
+      "phrases": [
+        {
+          "text": "Les debilitats solen ser <strong>fortaleses mostrades en llocs equivocats</strong>.",
+          "kind": "received"
+        },
+        {
+          "text": "No ets estrany per tenir gustos diferents, <strong>només sigues tu mateix</strong>.",
+          "kind": "said"
+        },
+        {
+          "text": "Gràcies per escoltar-me i venir; <strong>el simple fet que siguis aquí</strong> ja em fa sentir millor.",
+          "kind": "received"
+        },
+        {
+          "text": "Mai no t'odiaria pel que ha passat; <strong>el que importa és que estiguis bé</strong>.",
+          "kind": "said"
+        }
+      ]
+    },
+    "synergy": {
+      "title": "Sinergitza",
+      "subtitle": "Un exemple de sinergia a la meva vida",
+      "paragraphs": [
+        "Hi ha molts exemples de sinergia, però el meu preferit sempre serà quan el meu gran amic Ian no sabia quin contingut pujar a YouTube i li vaig aconsellar pujar Umamusume, una franquícia que adoro i un dels meus jocs preferits. Em vaig comprometre a ajudar-lo amb els vídeos: <strong>ell va guanyar contingut per al seu canal</strong> i un joc que li va acabar agradant, i <strong>jo vaig guanyar poder parlar més</strong> d'Umamusume i ajudar-lo amb els seus vídeos, cosa que gaudeixo molt. En resum, <strong>ajuntant els meus coneixements i el seu carisma com a youtuber</strong> surt un contingut molt bo."
+      ]
+    },
+    "balance": {
+      "title": "Esmola la serra",
+      "subtitle": "El meu equilibri personal en les 4 dimensions",
+      "intro": "Per donar el millor de mi necessito <strong>cuidar-me en totes les àrees</strong>, no només en una. Aquestes són les coses que faig en cada dimensió per mantenir l'equilibri.",
+      "dimensions": [
+        {
+          "name": "Física",
+          "hint": "Cos i salut",
+          "items": [
+            "Dormir sempre les meves 8 hores",
+            "Menjar una peça de fruita al dia",
+            "Anar al gimnàs",
+            "Jugar a bàsquet o simplement sortir a fer un volt"
+          ]
+        },
+        {
+          "name": "Social / emocional",
+          "hint": "Relacions i emocions",
+          "items": [
+            "Parlar i riure amb els meus amics, ja sigui amb acudits o memes",
+            "Jugar als escacs amb la meva família",
+            "Soc <strong>molt estable emocionalment</strong>: els meus amics fan broma que l'única cosa que em preocupa és que no em surti un personatge en un joc, i en part tenen raó",
+            "Tinc molt clar el que vull, el que necessito i el que importa de debò, i estic <strong>molt agraït</strong> de la sort que tinc"
+          ]
+        },
+        {
+          "name": "Mental",
+          "hint": "Aprenentatge i creixement",
+          "items": [
+            "Treballar",
+            "Aprendre coses noves (dibuixar, escacs…)",
+            "Programar els meus propis projectes"
+          ]
+        },
+        {
+          "name": "Espiritual",
+          "hint": "Valors i propòsit",
+          "items": [
+            "Alegrar els qui m'envolten",
+            "Escoltar la música que m'agrada"
+          ]
+        }
+      ]
+    }
+  },
+  "project": {
+    "title": "Projecte personal",
+    "description": "Galeria privada per a Android per guardar imatges, vídeos i GIF al mòbil, organitzats amb etiquetes (franquícia, personatge…), filtres i regles automàtiques. Tot es desa en local: sense servidor, sense compte i sense aparèixer a la galeria del sistema. Inclou bloqueig amb PIN i còpies de seguretat xifrades.",
+    "button": "Veure a GitHub",
+    "imageAlt": "Imatge de"
+  },
+  "certificates": {
+    "title": "Certificats",
+    "intro": "Formació i cursos que he completat. Fes clic en un per veure'l en gran.",
+    "altPrefix": "Certificat",
+    "titles": [
+      "V7 · Creació de videojocs amb Unity (avançat, projectes)",
+      "V6 · Creació de videojocs amb Unity (intermedi)",
+      "V5 · Creació de videojocs amb Unity (inicial)",
+      "V4 · Creació de videojocs amb Unreal, Stencyl i Roblox",
+      "V3 · Creació de videojocs amb Scratch (avançat)",
+      "GBL · Minecraft Exploration, Galaxy, arquitectura i Redstone Lab",
+      "XIII Certamen Nacional de Lectura en Veu Alta"
+    ]
+  }
+}

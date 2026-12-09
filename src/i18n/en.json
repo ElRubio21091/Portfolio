@@ -1,0 +1,266 @@
+{
+  "meta": {
+    "title": "Raúl | Portfolio",
+    "description": "Raúl's portfolio, web developer."
+  },
+  "nav": {
+    "about": "about me",
+    "cv": "resume",
+    "skills": "skills",
+    "paradigm": "paradigm",
+    "habits": "7 habits",
+    "project": "project",
+    "certificates": "certificates",
+    "language": "Language"
+  },
+  "hero": {
+    "hello": "const greeting = \"Hello, world\";",
+    "title": "I'm Raúl,<br />web developer.",
+    "lead": "I learn by building things. This is my portfolio.",
+    "cta": "View resume",
+    "photoAlt": "Photo of Raúl"
+  },
+  "about": {
+    "title": "About me",
+    "paragraphs": [
+      "I'm a <strong>motivated and hard-working</strong> person: I like to give my best, whether I'm finishing a task or solving a problem. I enjoy <strong>helping others</strong>, learning new things and taking on challenges to get a little better every day.",
+      "I studied <strong>Web Application Development (DAW)</strong> at <strong>SA Palomera</strong>, where I built a solid foundation in <strong>web development, programming and problem solving</strong>. I also studied <strong>Video Game Development</strong> at a programming academy, which let me explore my interest in programming, creativity and interactive technologies.",
+      "It all started when I was a kid with <strong>Scratch</strong>: I discovered how fun it is to create things with code and to understand how the pieces of a program fit together. Since then, programming has become an important part of my interests and my career goals.",
+      "I come from a <strong>family of programmers and web designers</strong>: my brother, my cousin and my uncle work in the industry. Their example has inspired me to keep developing my skills and to build a career in technology and software development."
+    ],
+    "closing": "I see myself as a <strong>curious, adaptable and committed</strong> person, always willing to learn, take on new challenges and contribute to the team."
+  },
+  "cv": {
+    "title": "Resume",
+    "text": "My resume in Europass format. You can view it or download it as a PDF.",
+    "open": "Open Europass CV",
+    "download": "Download PDF"
+  },
+  "skills": {
+    "title": "Skills",
+    "technical": "// technical",
+    "personal": "// personal",
+    "technicalItems": [
+      {
+        "nombre": "JavaScript"
+      },
+      {
+        "nombre": "HTML"
+      },
+      {
+        "nombre": "C#"
+      },
+      {
+        "nombre": "Languages",
+        "detalle": "Spanish · Catalan · English"
+      }
+    ],
+    "personalItems": [
+      {
+        "nombre": "Smart work",
+        "detalle": "I organize and prioritize to work better, not just more."
+      },
+      {
+        "nombre": "Good communication",
+        "detalle": "I explain myself clearly and I know how to listen."
+      },
+      {
+        "nombre": "Easily motivated",
+        "detalle": "A new challenge gives me the energy to get started."
+      },
+      {
+        "nombre": "Attention to detail",
+        "detalle": "I review my work until it's right."
+      }
+    ]
+  },
+  "paradigm": {
+    "title": "Personal paradigm",
+    "intro": "My principles, arranged in three levels: the bottom holds up the top.",
+    "levels": [
+      {
+        "etiqueta": "top",
+        "puntos": [
+          "Always be on time."
+        ]
+      },
+      {
+        "etiqueta": "growth",
+        "puntos": [
+          "Develop and strengthen your passions.",
+          "A good attitude is the key to success."
+        ]
+      },
+      {
+        "etiqueta": "foundations",
+        "puntos": [
+          "Exercise, eat well and take care of the people you consider family.",
+          "Working as a team, dreams come true.",
+          "Live and let live."
+        ]
+      }
+    ]
+  },
+  "habits": {
+    "title": "7 Habits",
+    "intro": "The habits from “The 7 Habits of Highly Effective People” (Stephen R. Covey), applied to my life.",
+    "habitLabel": "habit",
+    "proactive": {
+      "title": "Be proactive",
+      "subtitle": "An example of proactivity in my life",
+      "paragraphs": [
+        "During my internship I am usually asked to fix bugs on client websites or to add features to a program we are developing. One of those websites, Delite, used <strong>very outdated methods and code</strong> to generate PDFs. Seeing the situation, my boss told me that since it worked, I should <strong>leave it as it was</strong>.",
+        "But I knew it would <strong>cause problems very soon</strong>, so I decided to <strong>migrate to a different library and rebuild the whole PDF generation system</strong>. Thanks to that, we now use this system on <strong>all of our client websites</strong>."
+      ]
+    },
+    "mission": {
+      "title": "Begin with the end in mind",
+      "subtitle": "My mission statement",
+      "text": "I want to be someone <strong>people can trust</strong> and feel comfortable around; someone you can tell your fears and quirks to and who, instead of pointing at you and judging you, treats you with <strong>warmth and understanding</strong>. I also want to be <strong>a role model</strong> for my future children and for the people who know me, so that they learn to treat the world with <strong>respect and with joy</strong> for the things we value in this life, always seeking to live well together. To do this, I commit to <strong>listening, understanding, treating everyone with respect</strong> and <strong>offering a smile</strong> to anyone who needs one."
+    },
+    "priorities": {
+      "title": "First things first",
+      "subtitle": "My priorities: rocks, pebbles and sand",
+      "intro": "If you fill a jar with sand first, the rocks no longer fit; if you <strong>start with the rocks</strong>, everything else finds its place. This is how I order what matters in my life.",
+      "levels": [
+        {
+          "name": "Rocks",
+          "hint": "What matters most",
+          "items": [
+            "Education",
+            "Respect",
+            "Health",
+            "Family",
+            "Friendships",
+            "Studies",
+            "Security"
+          ]
+        },
+        {
+          "name": "Pebbles",
+          "hint": "Important, but they can wait",
+          "items": [
+            "Sport",
+            "Contacts",
+            "Personal projects",
+            "Hobbies"
+          ]
+        },
+        {
+          "name": "Sand",
+          "hint": "Small things that fill the gaps",
+          "items": [
+            "Comfy pyjamas and a comfy bed",
+            "A glass of milk or a coffee in the morning, with the occasional croissant",
+            "Video games, series and franchises I am passionate about",
+            "Funny videos and pictures that make me smile (memes)"
+          ]
+        }
+      ]
+    },
+    "winWin": {
+      "title": "Think win-win",
+      "subtitle": "An example of a win-win situation in my life",
+      "me": "I win",
+      "other": "You win",
+      "paragraphs": [
+        "Very fun or interesting games often come out that my brother and I both want to play, but they are very expensive. So we usually agree to <strong>split the cost</strong> and use Steam Families so that we can both play them for <strong>half the price</strong>. If we really like the game and want to play it together, we then buy it for the other Steam account too."
+      ]
+    },
+    "empathy": {
+      "title": "Seek first to understand, then to be understood",
+      "subtitle": "Empathetic phrases I have received or said",
+      "received": "Received",
+      "said": "Said by me",
+      "phrases": [
+        {
+          "text": "Weaknesses are often <strong>strengths shown in the wrong places</strong>.",
+          "kind": "received"
+        },
+        {
+          "text": "You are not weird for having different tastes, <strong>just be yourself</strong>.",
+          "kind": "said"
+        },
+        {
+          "text": "Thank you for listening to me and coming; <strong>just having you here</strong> already makes me feel better.",
+          "kind": "received"
+        },
+        {
+          "text": "I would never hate you for what happened; <strong>what matters is that you are okay</strong>.",
+          "kind": "said"
+        }
+      ]
+    },
+    "synergy": {
+      "title": "Synergize",
+      "subtitle": "An example of synergy in my life",
+      "paragraphs": [
+        "There are many examples of synergy, but my favourite will always be when my great friend Ian did not know what content to upload to YouTube and I suggested Umamusume, a franchise I love and one of my favourite games. I committed to helping him with the videos: <strong>he gained content for his channel</strong> and a game he ended up enjoying, and <strong>I got to talk more about Umamusume</strong> and help him with his videos, which I really enjoy. In short, <strong>combining my knowledge with his charisma as a YouTuber</strong> makes really good content."
+      ]
+    },
+    "balance": {
+      "title": "Sharpen the saw",
+      "subtitle": "My personal balance across the 4 dimensions",
+      "intro": "To give my best, I need to <strong>look after myself in every area</strong>, not just one. These are the things I do in each dimension to stay balanced.",
+      "dimensions": [
+        {
+          "name": "Physical",
+          "hint": "Body and health",
+          "items": [
+            "Always getting my 8 hours of sleep",
+            "Eating a piece of fruit every day",
+            "Going to the gym",
+            "Playing basketball or simply going out for a walk"
+          ]
+        },
+        {
+          "name": "Social / emotional",
+          "hint": "Relationships and feelings",
+          "items": [
+            "Talking and laughing with my friends, whether with jokes or memes",
+            "Playing chess with my family",
+            "I am <strong>very emotionally stable</strong>: my friends joke that the only thing I worry about is not getting a character in a game, and they are partly right",
+            "I am very clear about what I want, what I need and what really matters, and I am <strong>very grateful</strong> for how lucky I am"
+          ]
+        },
+        {
+          "name": "Mental",
+          "hint": "Learning and growth",
+          "items": [
+            "Working",
+            "Learning new things (drawing, chess…)",
+            "Programming my own projects"
+          ]
+        },
+        {
+          "name": "Spiritual",
+          "hint": "Values and purpose",
+          "items": [
+            "Bringing joy to the people around me",
+            "Listening to the music I like"
+          ]
+        }
+      ]
+    }
+  },
+  "project": {
+    "title": "Personal project",
+    "description": "Private Android gallery for keeping images, videos and GIFs on your phone, organized with tags (franchise, character…), filters and automatic rules. Everything is stored locally: no server, no account and nothing shows up in the system gallery. It includes a PIN lock and encrypted backups.",
+    "button": "View on GitHub",
+    "imageAlt": "Image of"
+  },
+  "certificates": {
+    "title": "Certificates",
+    "intro": "Training and courses I have completed. Click one to see it full size.",
+    "altPrefix": "Certificate",
+    "titles": [
+      "V7 · Video game creation with Unity (advanced, projects)",
+      "V6 · Video game creation with Unity (intermediate)",
+      "V5 · Video game creation with Unity (beginner)",
+      "V4 · Video game creation with Unreal, Stencyl and Roblox",
+      "V3 · Video game creation with Scratch (advanced)",
+      "GBL · Minecraft Exploration, Galaxy, architecture and Redstone Lab",
+      "13th National Reading Aloud Contest"
+    ]
+  }
+}

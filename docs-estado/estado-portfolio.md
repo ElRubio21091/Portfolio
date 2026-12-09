@@ -1,6 +1,6 @@
 # Estado del portfolio
 
-_Última actualización: 2026-12-07_
+_Última actualización: 2026-12-09_
 
 ## Stack
 - **Astro 7** (`astro ^7.3.5`), sin integraciones. `astro.config.mjs` solo configura i18n.
@@ -12,13 +12,14 @@ _Última actualización: 2026-12-07_
 ## Estructura
 | Archivo | Contenido |
 |---|---|
-| `src/i18n/ui.ts` | **Todos los textos** en en/es/ca + `getLang()` y `useTranslations()`. Las listas van en el mismo orden en los 3 idiomas (las imágenes se asignan por posición). |
+| `src/i18n/en.json`, `es.json`, `ca.json` | **Todos los textos**, un JSON por idioma con las mismas claves (el inglés define la estructura). Las listas van en el mismo orden en los 3 idiomas (las imágenes se asignan por posición). Sin comentarios ni comas finales (es JSON). |
+| `src/i18n/ui.ts` | Importa los 3 JSON; exporta `languages`, `contact` (email y GitHub), `getLang()` y `useTranslations()`. Si a un JSON le falta una clave, el editor avisa aquí. |
 | `src/layouts/Layout.astro` | `<head>` (lang, description y `hreflang` según idioma), fuentes, variables CSS globales, nav fija con **selector EN · ES · CA**, footer. |
 | `src/components/Home.astro` | Contenido de la página: Hero (foto + fondo de código en inglés), **Sobre mí**, **Currículum** y el resto de componentes. |
 | `src/pages/index.astro`, `es/index.astro`, `ca/index.astro` | Solo montan `<Home />`; el idioma sale de `Astro.currentLocale`. |
 | `src/components/Habilidades.astro` | Habilidades técnicas (JavaScript, HTML, C#, Idiomas) y personales (4 tarjetas). |
 | `src/components/Paradigma.astro` | Pirámide de principios personales en 3 niveles (cima / crecimiento / cimientos). |
-| `src/components/Habitos.astro` | Sección **7 Hábitos** (tarea 7HHEP, Covey): 01 Sé proactivo (ejemplo personal), 02 Empieza con un fin en mente (misión en caja tipo editor `mission.md`, sin PDF), 03 Primero lo primero (rocas / piedras / arena en 3 tarjetas con textura CSS), 04 Ganar-ganar (insignias "Yo gano + Tú ganas" + historia), 05 Entender primero (frases empáticas como chat: `kind: 'received'` a la izquierda / `'said'` a la derecha), 06 Sinergia ("1 + 1 = 3" + historia), 07 Afila la sierra (equilibrio personal: 4 tarjetas física / social-emocional / mental / espiritual). Textos reales del usuario en `habits` de `ui.ts`, con palabras clave en `<strong>` (se pintan con `set:html`). |
+| `src/components/Habitos.astro` | Sección **7 Hábitos** (tarea 7HHEP, Covey): 01 Sé proactivo (ejemplo personal), 02 Empieza con un fin en mente (misión en caja tipo editor `mission.md`, sin PDF), 03 Primero lo primero (rocas / piedras / arena en 3 tarjetas con textura CSS), 04 Ganar-ganar (insignias "Yo gano + Tú ganas" + historia), 05 Entender primero (frases empáticas como chat: `kind: 'received'` a la izquierda / `'said'` a la derecha), 06 Sinergia ("1 + 1 = 3" + historia), 07 Afila la sierra (equilibrio personal: 4 tarjetas física / social-emocional / mental / espiritual). Textos reales del usuario en `habits` de los JSON de idioma, con palabras clave en `<strong>` (se pintan con `set:html`). |
 | `src/components/ProyectoPersonal.astro` | Tarjeta del proyecto personal: **Gestor Multimedia RRM** (app Android en Flutter/Dart/Kotlin/SQLite), botón "Ver en GitHub" → https://github.com/ElRubio21091/GestorMultimediaRRM. Sin imagen: muestra una **caja "RRM"** hecha con CSS (campo `imagen: ''`; al poner una ruta se usa la imagen). |
 | `src/components/Certificados.astro` | Rejilla con 7 certificados (ClauTIC 2019–2025 y Lectura en Voz Alta 2017). |
 
@@ -31,7 +32,7 @@ Orden de secciones en la página: Inicio → Sobre mí → Currículum → Habil
 - `favicon.svg`, `favicon.ico` ✅
 
 ## Requisitos acordados
-- **Idiomas: inglés (por defecto), español y catalán.** Todo texto nuevo debe añadirse en los tres en `src/i18n/ui.ts`.
+- **Idiomas: inglés (por defecto), español y catalán.** Todo texto nuevo debe añadirse en los tres JSON de `src/i18n/` (`en.json`, `es.json`, `ca.json`).
 
 ## Pendientes detectados
 - [x] ~~7 Hábitos con lorem ipsum~~ → textos reales del usuario en en/es/ca (sin commit). Pendiente: el usuario revisa las introducciones de los hábitos 3 y 7 (redactadas por Claude) y las traducciones.
