@@ -45,8 +45,8 @@ Orden de secciones en la página: Inicio → Sobre mí → Currículum → Habil
 - [x] ~~Falta `public/cv-europass.pdf`~~ → subido por el usuario (versión antigua y provisional; pendiente de actualizar).
 - [x] ~~Proyecto personal con datos de ejemplo~~ → ahora Gestor Multimedia RRM.
 - [ ] Portada real del proyecto (por ahora caja "RRM" en CSS; el usuario la pensará).
-- [ ] Imágenes duplicadas sueltas en la raíz de `public/` (`javascript.jpg`, `html.png`, `idiomas.png`, `inteligente.png`, `motivacion.png`) que no se usan — posibles restos a limpiar.
-- [ ] `public/desktop.ini` (archivo de Windows) se publicaría con el sitio.
+- [x] ~~Imágenes duplicadas sueltas en `public/`~~ → borradas (no se usaban; eran versiones antiguas de las de `public/habilidades/`).
+- [x] ~~`public/desktop.ini`~~ → borrado; `desktop.ini` y `Thumbs.db` añadidos a `.gitignore`.
 - [x] ~~`package.json` se llamaba `helpless-hubble`~~ → ahora `raul-portfolio`.
 - [x] ~~Sin enlaces de contacto~~ → email y GitHub en el inicio y en el footer (`contact` en `ui.ts`). Sin LinkedIn (el usuario aún no tiene).
 - [x] ~~Cambios sin commitear~~ → commit local "Traducción en/es/ca, proyecto RRM y docs de estado" (**sin push**).
